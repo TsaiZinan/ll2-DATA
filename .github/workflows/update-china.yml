@@ -9,6 +9,7 @@ on:
     paths:
       - ".github/workflows/update-china.yml"
       - "scripts/update_china.py"
+      - "scripts/china_calendar_details.py"
       - "scripts/china_taxonomy.py"
 
 permissions:

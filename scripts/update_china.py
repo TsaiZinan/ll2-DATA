@@ -11,8 +11,10 @@ from urllib.parse import parse_qs, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 if __package__:
+    from .china_calendar_details import source_label, summarize
     from .china_taxonomy import classify_ll2
 else:
+    from china_calendar_details import source_label, summarize
     from china_taxonomy import classify_ll2
 
 BASE = "https://ll.thespacedevs.com/2.3.0/"
@@ -23,7 +25,6 @@ PERIOD = 3605  # Small margin around LL2's rolling one-hour window.
 PAGE_SIZE = 100
 UTC = timezone.utc
 BREAKDOWN_VERSION = 1
-OUTCOMES = ("success", "failure", "unknown")
 taxonomy_source = Path(__file__).with_name("china_taxonomy.py").read_text(encoding="utf-8")
 TAXONOMY_HASH = hashlib.sha256(taxonomy_source.encode("utf-8")).hexdigest()
 
@@ -93,7 +94,7 @@ def next_offset(page, count, offset, endpoint):
 def new_job(now, public, last_full):
     until = utc(now).replace(hour=0, minute=0, second=0, microsecond=0)
     # Include the 60-day overlap after downtime; a monthly full scan also handles deletions.
-    full = (not has_breakdown(public) or public.get("source") != "Launch Library 2" or
+    full = (not has_launch_details(public) or public.get("source") != "Launch Library 2" or
             not public.get("coverage", {}).get("complete") or not last_full or now - last_full >= 30 * 86400)
     since = None
     if not full:
@@ -102,12 +103,14 @@ def new_job(now, public, last_full):
     return {"breakdown_version": BREAKDOWN_VERSION, "taxonomy": TAXONOMY_HASH,
             "until": iso(until), "since": since,
             "phase": "agencies", "offset": 0, "count": None, "providers": [], "seen": [],
-            "companies": {}, "models": {}, "daily_groups": {}}
+            "companies": {}, "models": {}, "launches": []}
 
 
-def has_breakdown(calendar):
+def has_launch_details(calendar):
     breakdown = (calendar or {}).get("breakdown")
-    return isinstance(breakdown, dict) and breakdown.get("version") == BREAKDOWN_VERSION
+    launches = (calendar or {}).get("launches")
+    return (isinstance(breakdown, dict) and breakdown.get("version") == BREAKDOWN_VERSION and
+            isinstance(launches, list) and len(launches) == calendar.get("total_launches"))
 
 
 def page_query(job):
@@ -135,17 +138,22 @@ def read_launch(row, job, providers):
     if status in (1, 2, 5, 6, 8):  # Go, TBD, hold, in flight, TBC are not completed launches.
         return None
     outcome = "success" if status == 3 else "failure" if status in (4, 7) else "unknown"
-    return [day, outcome]
-
-
-def save_group(job, row, day, outcome):
     company_id, company, model_id, model = classify_ll2(row)
     for table, key, value in ((job["companies"], company_id, company), (job["models"], model_id, model)):
         if table.setdefault(key, value) != value:
             raise InconsistentPage("Inconsistent provider or rocket classification")
-    groups = job["daily_groups"].setdefault(day, {}).setdefault(company_id, {})
-    counts = groups.setdefault(model_id, [0, 0, 0])
-    counts[OUTCOMES.index(outcome)] += 1
+    launch = {"id": row["id"], "date": day, "company": company_id, "model": model_id, "outcome": outcome}
+    name = source_label((row.get("mission") or {}).get("name")) or source_label(row.get("name"))
+    if name:
+        launch["name"] = name
+    pad = row.get("pad") or {}
+    site = source_label((pad.get("location") or {}).get("name")) or source_label(pad.get("name"))
+    if site:
+        launch["site"] = site
+    precision = (row.get("net_precision") or {}).get("abbrev")
+    if precision in ("MIN", "SEC"):
+        launch["time"] = date.strftime("%H:%M" if precision == "MIN" else "%H:%M:%S")
+    return launch
 
 
 def accept_page(page, job, previous_providers):
@@ -179,15 +187,13 @@ def accept_page(page, job, previous_providers):
             key = row.get("id")
             if not isinstance(key, str) or not key:
                 raise InconsistentPage("Missing launch ID")
-            digest = hashlib.sha256(key.encode()).hexdigest()
-            if digest in seen:
+            if key in seen:
                 raise InconsistentPage("Duplicate launch ID")
-            seen.add(digest)
-            job["seen"].append(digest)
+            seen.add(key)
+            job["seen"].append(key)
             record = read_launch(row, job, providers)
             if record is not None:
-                day, outcome = record
-                save_group(job, row, day, outcome)
+                job["launches"].append(record)
         if offset is None:
             if len(seen) != page["count"]:
                 raise InconsistentPage("Unique launch count mismatch")
@@ -199,26 +205,22 @@ def accept_page(page, job, previous_providers):
 def make_calendar(job, public, now):
     since = job["since"]
     previous = public["breakdown"] if since else {}
-    retained = [row for row in previous.get("rows", []) if row[0] < since]
-    if not job["daily_groups"] and (not since or len(retained) < len(previous["rows"])):
-        raise ValueError("Empty response would erase previously known launches")
-
-    rows = list(retained)
-    for day, companies in sorted(job["daily_groups"].items()):
-        for company, models in sorted(companies.items()):
-            rows.extend([day, company, model, *counts] for model, counts in sorted(models.items()))
-
-    # The public calendar and both independently selectable filters use the same counts.
-    totals = {}
-    for day, _, _, success, failure, unknown in rows:
-        daily = totals.setdefault(day, [0, 0, 0])
-        for index, count in enumerate((success, failure, unknown)):
-            daily[index] += count
-    days = [{"date": day, **dict(zip(OUTCOMES, counts))} for day, counts in sorted(totals.items())]
+    launches = list(job["launches"])
     if since:
-        older_days = [day for day in public["days"] if day["date"] < since]
-        if older_days != [day for day in days if day["date"] < since]:
-            raise ValueError("Retained filter rows do not reconcile with the published daily totals")
+        retained = [launch for launch in public["launches"] if launch["date"] < since]
+        days, rows = summarize(retained)
+        if (days != [day for day in public["days"] if day["date"] < since] or
+                rows != [row for row in previous["rows"] if row[0] < since]):
+            raise ValueError("Retained launches do not reconcile with the published counts")
+        if not launches and len(retained) < len(public["launches"]):
+            raise ValueError("Empty response would erase previously known launches")
+        # A corrected NET can move a retained ID into the newly scanned window.
+        refreshed_ids = set(job["seen"])
+        launches.extend(launch for launch in retained if launch["id"] not in refreshed_ids)
+    if not launches:
+        raise ValueError("Empty response would erase previously known launches")
+    launches.sort(key=lambda launch: (launch["date"], launch.get("time", "~"), launch["id"]))
+    days, rows = summarize(launches)
     breakdown = {"version": BREAKDOWN_VERSION, "rows": rows}
     for field, column in (("companies", 1), ("models", 2)):
         catalog = {**previous.get(field, {}), **job[field]}
@@ -226,7 +228,7 @@ def make_calendar(job, public, now):
     through = datetime.fromisoformat(job["until"].replace("Z", "+00:00")).date() - timedelta(days=1)
     return {"schema_version": 1, "country_code": "CHN", "source": "Launch Library 2",
             "updated_at": iso(utc(now)), "coverage": {"complete": True, "through": through.isoformat()},
-            "total_launches": sum(map(sum, totals.values())), "days": days, "breakdown": breakdown}
+            "total_launches": len(launches), "days": days, "breakdown": breakdown, "launches": launches}
 
 
 def sync(directory, fetch=request_page, clock=time.time):
@@ -241,16 +243,16 @@ def sync(directory, fetch=request_page, clock=time.time):
         return False
 
     job = state.get("job")
-    if job and (job.get("breakdown_version") != BREAKDOWN_VERSION or job.get("taxonomy") != TAXONOMY_HASH):
-        # Older checkpoints contain daily totals only. Keep their quota and cooldown,
-        # and start a fresh scan so classification is complete for every day.
+    if job and (job.get("breakdown_version") != BREAKDOWN_VERSION or job.get("taxonomy") != TAXONOMY_HASH or
+                not isinstance(job.get("launches"), list)):
+        # Older checkpoints only stored counts. Preserve their quota and cooldown.
         job = None
         state.pop("job")
         write_json(state_path, state)
     if not job:
         yesterday = (utc(now).date() - timedelta(days=1)).isoformat()
         same_taxonomy = state.get("taxonomy") == TAXONOMY_HASH
-        if (same_taxonomy and has_breakdown(public) and public.get("source") == "Launch Library 2" and public.get("coverage", {}).get("complete")
+        if (same_taxonomy and has_launch_details(public) and public.get("source") == "Launch Library 2" and public.get("coverage", {}).get("complete")
                 and public["coverage"].get("through") == yesterday and state.get("last_full")):
             return True
         job = new_job(now, public, state.get("last_full") if same_taxonomy else None)

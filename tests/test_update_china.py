@@ -69,6 +69,52 @@ class SyncTest(unittest.TestCase):
                 self.assertEqual(read_json(self.output, None), existing)
                 self.assertNotIn("job", read_json(self.state, {}))
 
+    def test_details_use_source_names_utc_precision_and_available_sites(self):
+        precise = dict(row(1, "2024-04-01T00:20:14+08:00"), name="Vehicle | Flight 1",
+                       mission={"name": "Flight 1"}, net_precision={"abbrev": "SEC"},
+                       pad={"name": "Pad 3", "location": {"name": "Jiuquan"}})
+        minute = dict(row(2, status=7), name="Named launch", net_precision={"abbrev": "MIN"}, pad={"name": "Pad 3"})
+        day_only = dict(row(3, status=9), net_precision={"abbrev": "DAY"}, pad=None, mission=None)
+        request = Mock(side_effect=[agencies(), page([day_only, minute, precise])])
+        self.assertTrue(sync(self.root, request, lambda: NOW))
+        details = read_json(self.output, {})["launches"]
+        company, _, model, _ = classify_ll2(precise)
+        self.assertEqual(details[0], {"id": "1", "date": "2024-03-31", "company": company, "model": model,
+                                      "outcome": "success", "name": "Flight 1", "time": "16:20:14", "site": "Jiuquan"})
+        self.assertEqual((details[1]["name"], details[1]["time"], details[1]["site"], details[1]["outcome"]),
+                         ("Named launch", "03:01", "Pad 3", "failure"))
+        self.assertEqual(details[2], {"id": "3", "date": "2024-04-01", "company": company,
+                                      "model": classify_ll2(day_only)[2], "outcome": "unknown"})
+        self.assertEqual(request.call_count, 2)
+
+    def test_old_classified_snapshot_and_checkpoint_refetch_all_launch_details(self):
+        self.assertTrue(sync(self.root, Mock(side_effect=[agencies(), page([row(1)])]), lambda: NOW))
+        old = read_json(self.output, {})
+        old.pop("launches")
+        write_json(self.output, old)
+        state = read_json(self.state, {})
+        state.update(attempts=[NOW] * 6, job={"phase": "launches", "breakdown_version": 1,
+                                              "taxonomy": state["taxonomy"], "daily_groups": {}})
+        write_json(self.state, state)
+        self.assertFalse(sync(self.root, Mock(side_effect=AssertionError), lambda: NOW + 1))
+        self.assertEqual(read_json(self.output, {}), old)
+        request = Mock(side_effect=[agencies(), page([row(1)])])
+        self.assertTrue(sync(self.root, request, lambda: NOW + PERIOD))
+        self.assertNotIn("net__gte", request.call_args.args[0])
+        self.assertEqual([r["id"] for r in read_json(self.output, {})["launches"]], ["1"])
+
+    def test_date_correction_across_incremental_boundary_replaces_the_original_launch(self):
+        old = row(1, "2020-03-01T02:00:00Z")
+        self.assertTrue(sync(self.root, Mock(side_effect=[agencies(), page([old, row(2)])]), lambda: NOW))
+        corrected = dict(row(1, status=7), name="Corrected name")
+        request = Mock(side_effect=[agencies(), page([corrected, row(2)])])
+        self.assertTrue(sync(self.root, request, lambda: NOW + 86400))
+        current = read_json(self.output, {})
+        self.assertIn("net__gte", request.call_args.args[0])
+        self.assertEqual([r["id"] for r in current["launches"]], ["1", "2"])
+        self.assertEqual(current["launches"][0]["name"], "Corrected name")
+        self.assertEqual(current["days"], [{"date": "2024-04-01", "success": 1, "failure": 1, "unknown": 0}])
+
     def test_resumes_under_rolling_budget_preserving_seed_until_complete(self):
         existing = {"source": "GCAT", "days": [], "coverage": {"complete": False}}
         write_json(self.output, existing)

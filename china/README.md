@@ -6,6 +6,12 @@ The experimental calendar reads `china/launch-calendar.json`. Each UTC date cont
 
 The original `days` totals remain readable by existing clients. `breakdown.version = 1` adds dictionaries of companies (`name`, `sector`) and vehicle variants (`name`, `family`) and sparse rows `[UTC day, company ID, variant ID, successes, failures, unknowns]`. Each launch contributes once, so summing the rows for a date recovers that day's three published totals. Combining the company and rocket filters selects intersecting rows.
 
+### Daily launch details
+
+The top-level `launches` array contains one record per attempt. Each record includes the source launch `id`, UTC `date`, `company` and `model` dictionary IDs, and `outcome` (`success`, `failure` or `unknown`). Three optional strings carry the mission or flight `name`, `site`, and UTC `time` (`HH:mm` or `HH:mm:ss`). The same records generate the daily and filter totals. A client filtering a day uses both dictionary IDs to select its matching records. Older snapshots can lack `launches`.
+
+GCAT uses its Launch_Tag as the identifier and the Mission label with Flight as a fallback. It omits uncertain or missing clock times. LL2 uses its launch ID, mission name with the launch name as a fallback, and launch location with the pad name as a fallback. Only minute- or second-precision LL2 times are published. The scheduled job reads these fields from its existing historical launch pages. Upgrading an aggregate-only LL2 publication starts a full scan within the existing request budget. Afterward incremental updates replace corrected records by ID and date.
+
 The first company level describes the launch organization. State-owned commercial operators belong to the state group. Privately controlled operators belong to the private group; newly encountered providers without a verified classification can appear separately. The rocket family includes all its variants. For example, the Long March 5 family includes both the standard vehicle and Long March 5B. Known upper-stage configurations of the same vehicle are folded into that variant. See `scripts/china_taxonomy.py` for source aliases and the [classification notes](classification.md) for grouping rules and sources.
 
 `china/launch-calendar-filtered.json` is the attributed, filterable GCAT fallback. It is kept separately from the rolling LL2 publication. After a classification change the updater rebuilds historical groups without clearing the recorded API quota or retry time. The previous complete publication remains available during the rebuild.
