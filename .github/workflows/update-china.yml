@@ -9,6 +9,7 @@ on:
     paths:
       - ".github/workflows/update-china.yml"
       - "scripts/update_china.py"
+      - "scripts/china_taxonomy.py"
 
 permissions:
   contents: write
@@ -27,7 +28,7 @@ jobs:
           ref: main
           fetch-depth: 1
       - name: Test synchronization offline
-        run: python3 -m unittest discover -s tests -p 'test_update_china.py'
+        run: python3 -m unittest discover -s tests -p 'test_*china*.py'
       - name: Fetch a bounded batch of launch history
         id: sync
         run: python3 scripts/update_china.py

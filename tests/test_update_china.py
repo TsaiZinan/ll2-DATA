@@ -9,6 +9,7 @@ from urllib.error import HTTPError
 from urllib.parse import parse_qs, urlsplit
 
 from scripts.update_china import AGENCIES, PREVIOUS, PERIOD, sync, write_json, read_json
+from scripts.china_taxonomy import classify_ll2
 
 NOW = datetime(2024, 4, 2, 12, tzinfo=timezone.utc).timestamp()
 
@@ -129,6 +130,66 @@ class SyncTest(unittest.TestCase):
         get = Mock(side_effect=[page([]), agencies(), page([row(1)])])
         self.assertTrue(sync(self.root, get, lambda: NOW))
         self.assertIn("country_code=CN", get.call_args_list[1].args[0])
+
+    def test_legacy_checkpoint_restarts_with_persisted_quota_and_refreshes_current_legacy_snapshot(self):
+        old = {"source": "Launch Library 2", "coverage": {"complete": True, "through": "2024-04-01"},
+               "days": [{"date": "1970-01-01", "success": 61, "failure": 0, "unknown": 0}]}
+        write_json(self.output, old)
+        write_json(self.state, {"last_full": NOW - 10, "attempts": [NOW] * 6,
+                                "job": {"phase": "launches", "offset": 500, "days": {"1970-01-01": {"success": 61}}}})
+        no_requests = Mock(side_effect=AssertionError)
+        self.assertFalse(sync(self.root, no_requests, lambda: NOW + 2))
+        no_requests.assert_not_called()
+        self.assertEqual(read_json(self.output, {}), old)
+        fetched = Mock(side_effect=[agencies(), page([row(1), row(2)])])
+        self.assertTrue(sync(self.root, fetched, lambda: NOW + PERIOD))
+        self.assertTrue(fetched.call_args_list[0].args[0].startswith(AGENCIES))
+        self.assertIn("offset=0", fetched.call_args.args[0])
+        self.assertNotIn("net__gte", fetched.call_args.args[0])
+        new = read_json(self.output, {})
+        self.assertEqual(new["total_launches"], 2)
+        self.assertEqual(new["breakdown"]["rows"][0][3:], [2, 0, 0])
+
+    def test_correlated_groups_and_incremental_reclassification(self):
+        def mission(key, provider, model, when, result):
+            launch = row(key, when + "T10:00:00Z", status=result)
+            launch["launch_service_provider"]["name"] = provider
+            launch["rocket"] = {"configuration": {"full_name": model, "name": model}}
+            return launch
+
+        first = mission(1, "China Aerospace Science and Technology Corporation", "Long March 5",
+                        "2023-04-01", 3)
+        private = mission(2, "LandSpace", "Zhuque-2", "2024-04-01", 4)
+        state = mission(3, "China Aerospace Science and Technology Corporation", "Long March 5B",
+                        "2024-04-01", 3)
+        get = Mock(side_effect=[agencies(), page([first, private, state])])
+        self.assertTrue(sync(self.root, get, lambda: NOW))
+        before = read_json(self.output, {})["breakdown"]
+        state_company, _, state_model, _ = classify_ll2(state)
+        private_company, _, private_model, _ = classify_ll2(private)
+        self.assertNotEqual(state_company, private_company)
+        self.assertNotEqual(state_model, private_model)
+        self.assertIn(["2024-04-01", state_company, state_model, 1, 0, 0], before["rows"])
+        self.assertIn(["2024-04-01", private_company, private_model, 0, 1, 0], before["rows"])
+        revised = Mock(side_effect=[agencies(), page([state])])
+        self.assertTrue(sync(self.root, revised, lambda: NOW + 86400))
+        after = read_json(self.output, {})
+        self.assertEqual(after["breakdown"]["rows"][0], before["rows"][0])
+        self.assertNotIn(private_model, after["breakdown"]["models"])
+        self.assertNotIn(private_company, after["breakdown"]["companies"])
+        self.assertEqual(after["total_launches"], 2)
+
+    def test_taxonomy_change_reconciles_history_even_when_current_through_yesterday(self):
+        original = Mock(side_effect=[agencies(), page([row(1, "1970-01-01T00:00:00Z")])])
+        self.assertTrue(sync(self.root, original, lambda: NOW))
+        state = read_json(self.state, {})
+        state["taxonomy"] = "earlier classifier"
+        write_json(self.state, state)
+        get = Mock(side_effect=[agencies(), page([row(1, "1970-01-01T00:00:00Z", 7)])])
+        self.assertTrue(sync(self.root, get, lambda: NOW + 30))
+        self.assertNotIn("net__gte", get.call_args.args[0])
+        after = read_json(self.output, {})
+        self.assertEqual(after["breakdown"]["rows"][0][3:], [0, 1, 0])
 
 
 if __name__ == "__main__":

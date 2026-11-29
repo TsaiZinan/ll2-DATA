@@ -10,6 +10,11 @@ from urllib.error import HTTPError
 from urllib.parse import parse_qs, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
+if __package__:
+    from .china_taxonomy import classify_ll2
+else:
+    from china_taxonomy import classify_ll2
+
 BASE = "https://ll.thespacedevs.com/2.3.0/"
 AGENCIES = BASE + "agencies/"
 PREVIOUS = BASE + "launches/previous/"
@@ -17,6 +22,10 @@ REQUESTS_PER_HOUR = 6
 PERIOD = 3605  # Small margin around LL2's rolling one-hour window.
 PAGE_SIZE = 100
 UTC = timezone.utc
+BREAKDOWN_VERSION = 1
+OUTCOMES = ("success", "failure", "unknown")
+taxonomy_source = Path(__file__).with_name("china_taxonomy.py").read_text(encoding="utf-8")
+TAXONOMY_HASH = hashlib.sha256(taxonomy_source.encode("utf-8")).hexdigest()
 
 
 def utc(instant):
@@ -84,14 +93,21 @@ def next_offset(page, count, offset, endpoint):
 def new_job(now, public, last_full):
     until = utc(now).replace(hour=0, minute=0, second=0, microsecond=0)
     # Include the 60-day overlap after downtime; a monthly full scan also handles deletions.
-    full = (not public or public.get("source") != "Launch Library 2" or
+    full = (not has_breakdown(public) or public.get("source") != "Launch Library 2" or
             not public.get("coverage", {}).get("complete") or not last_full or now - last_full >= 30 * 86400)
     since = None
     if not full:
         through = datetime.fromisoformat(public["coverage"]["through"]).date()
         since = min(through + timedelta(days=1), until.date() - timedelta(days=60)).isoformat()
-    return {"until": iso(until), "since": since, "phase": "agencies", "offset": 0,
-            "count": None, "providers": [], "seen": [], "days": {}}
+    return {"breakdown_version": BREAKDOWN_VERSION, "taxonomy": TAXONOMY_HASH,
+            "until": iso(until), "since": since,
+            "phase": "agencies", "offset": 0, "count": None, "providers": [], "seen": [],
+            "companies": {}, "models": {}, "daily_groups": {}}
+
+
+def has_breakdown(calendar):
+    breakdown = (calendar or {}).get("breakdown")
+    return isinstance(breakdown, dict) and breakdown.get("version") == BREAKDOWN_VERSION
 
 
 def page_query(job):
@@ -120,6 +136,16 @@ def read_launch(row, job, providers):
         return None
     outcome = "success" if status == 3 else "failure" if status in (4, 7) else "unknown"
     return [day, outcome]
+
+
+def save_group(job, row, day, outcome):
+    company_id, company, model_id, model = classify_ll2(row)
+    for table, key, value in ((job["companies"], company_id, company), (job["models"], model_id, model)):
+        if table.setdefault(key, value) != value:
+            raise InconsistentPage("Inconsistent provider or rocket classification")
+    groups = job["daily_groups"].setdefault(day, {}).setdefault(company_id, {})
+    counts = groups.setdefault(model_id, [0, 0, 0])
+    counts[OUTCOMES.index(outcome)] += 1
 
 
 def accept_page(page, job, previous_providers):
@@ -161,8 +187,7 @@ def accept_page(page, job, previous_providers):
             record = read_launch(row, job, providers)
             if record is not None:
                 day, outcome = record
-                counts = job["days"].setdefault(day, {"success": 0, "failure": 0, "unknown": 0})
-                counts[outcome] += 1
+                save_group(job, row, day, outcome)
         if offset is None:
             if len(seen) != page["count"]:
                 raise InconsistentPage("Unique launch count mismatch")
@@ -173,15 +198,35 @@ def accept_page(page, job, previous_providers):
 
 def make_calendar(job, public, now):
     since = job["since"]
-    keep = [day for day in (public or {}).get("days", []) if since and day["date"] < since]
-    counts = job["days"]
-    if not counts and (not since or len(keep) < len(public["days"])):
+    previous = public["breakdown"] if since else {}
+    retained = [row for row in previous.get("rows", []) if row[0] < since]
+    if not job["daily_groups"] and (not since or len(retained) < len(previous["rows"])):
         raise ValueError("Empty response would erase previously known launches")
-    days = keep + [{"date": day, **counts[day]} for day in sorted(counts)]
+
+    rows = list(retained)
+    for day, companies in sorted(job["daily_groups"].items()):
+        for company, models in sorted(companies.items()):
+            rows.extend([day, company, model, *counts] for model, counts in sorted(models.items()))
+
+    # The public calendar and both independently selectable filters use the same counts.
+    totals = {}
+    for day, _, _, success, failure, unknown in rows:
+        daily = totals.setdefault(day, [0, 0, 0])
+        for index, count in enumerate((success, failure, unknown)):
+            daily[index] += count
+    days = [{"date": day, **dict(zip(OUTCOMES, counts))} for day, counts in sorted(totals.items())]
+    if since:
+        older_days = [day for day in public["days"] if day["date"] < since]
+        if older_days != [day for day in days if day["date"] < since]:
+            raise ValueError("Retained filter rows do not reconcile with the published daily totals")
+    breakdown = {"version": BREAKDOWN_VERSION, "rows": rows}
+    for field, column in (("companies", 1), ("models", 2)):
+        catalog = {**previous.get(field, {}), **job[field]}
+        breakdown[field] = {key: catalog[key] for key in sorted({row[column] for row in rows})}
     through = datetime.fromisoformat(job["until"].replace("Z", "+00:00")).date() - timedelta(days=1)
     return {"schema_version": 1, "country_code": "CHN", "source": "Launch Library 2",
             "updated_at": iso(utc(now)), "coverage": {"complete": True, "through": through.isoformat()},
-            "total_launches": sum(d["success"] + d["failure"] + d["unknown"] for d in days), "days": days}
+            "total_launches": sum(map(sum, totals.values())), "days": days, "breakdown": breakdown}
 
 
 def sync(directory, fetch=request_page, clock=time.time):
@@ -196,12 +241,19 @@ def sync(directory, fetch=request_page, clock=time.time):
         return False
 
     job = state.get("job")
+    if job and (job.get("breakdown_version") != BREAKDOWN_VERSION or job.get("taxonomy") != TAXONOMY_HASH):
+        # Older checkpoints contain daily totals only. Keep their quota and cooldown,
+        # and start a fresh scan so classification is complete for every day.
+        job = None
+        state.pop("job")
+        write_json(state_path, state)
     if not job:
         yesterday = (utc(now).date() - timedelta(days=1)).isoformat()
-        if (public and public.get("source") == "Launch Library 2" and public.get("coverage", {}).get("complete")
+        same_taxonomy = state.get("taxonomy") == TAXONOMY_HASH
+        if (same_taxonomy and has_breakdown(public) and public.get("source") == "Launch Library 2" and public.get("coverage", {}).get("complete")
                 and public["coverage"].get("through") == yesterday and state.get("last_full")):
             return True
-        job = new_job(now, public, state.get("last_full"))
+        job = new_job(now, public, state.get("last_full") if same_taxonomy else None)
         state["job"] = job
 
     while True:
@@ -236,6 +288,7 @@ def sync(directory, fetch=request_page, clock=time.time):
             if not job["since"]:
                 state["last_full"] = clock()
             state["providers"] = job["providers"]
+            state["taxonomy"] = TAXONOMY_HASH
             state.pop("job")
             state.pop("retry_after", None)
             write_json(state_path, state)
