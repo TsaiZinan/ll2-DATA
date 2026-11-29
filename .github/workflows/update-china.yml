@@ -1,0 +1,48 @@
+name: Update China launch calendar
+
+on:
+  schedule:
+    - cron: "23 */2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update-china.yml"
+      - "scripts/update_china.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: china-launch-calendar
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Test synchronization offline
+        run: python3 -m unittest discover -s tests -p 'test_update_china.py'
+      - name: Fetch a bounded batch of launch history
+        id: sync
+        run: python3 scripts/update_china.py
+      - name: Save calendar and request checkpoint
+        if: ${{ !cancelled() && steps.sync.outcome != 'skipped' }}
+        shell: bash
+        run: |
+          git add -- china/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update China launch calendar checkpoint'
+          for delay in 0 3 9; do
+            sleep "$delay"
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
