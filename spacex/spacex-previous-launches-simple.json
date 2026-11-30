@@ -1,7 +1,107 @@
 {
-  "updated_at": "2026-11-29T13:57:37.665Z",
-  "count": 749,
+  "updated_at": "2026-11-30T03:56:24.629Z",
+  "count": 750,
   "launches": [
+    {
+      "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
+      "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+      "slug": "falcon-9-block-5-cygnus-crs-2-ng-25-ss-james-jim-a",
+      "launch_pad": {
+        "id": 80,
+        "name": "Space Launch Complex 40",
+        "latitude": 28.56194122,
+        "longitude": -80.57735736,
+        "map_url": "https://www.google.com/maps?q=28.56194122,-80.57735736",
+        "location": {
+          "id": 12,
+          "name": "Cape Canaveral SFS, FL, USA",
+          "timezone_name": "America/New_York"
+        },
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA"
+        }
+      },
+      "mission_patches": [],
+      "first_stage_landing": {
+        "attempt": true,
+        "success": true,
+        "landing_location": {
+          "id": 62,
+          "name": "Landing Zone 40",
+          "abbrev": "LZ-40"
+        }
+      },
+      "net": "2026-11-29T15:47:23Z",
+      "status": {
+        "id": 3,
+        "name": "Launch Successful",
+        "abbrev": "Success",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
+      },
+      "rocket": {
+        "id": 7754,
+        "launcher_stage": [
+          {
+            "type": "Core",
+            "reused": true,
+            "launcher_flight_number": 9,
+            "launcher": {
+              "flight_proven": true,
+              "serial_number": "B1096",
+              "is_placeholder": false,
+              "status": {
+                "id": 3,
+                "name": "active"
+              },
+              "image": {
+                "id": 2630,
+                "name": "B1096 landing at LZ-2 (NROL-77)",
+                "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/b1096_landing_a_image_20251219190526.jpg",
+                "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/b1096_landing_a_image_thumbnail_20251219190527.jpeg",
+                "single_use": true
+              },
+              "details": "Falcon 9 booster.",
+              "successful_landings": 9,
+              "attempted_landings": 9,
+              "flights": 9,
+              "last_launch_date": "2026-11-29T15:47:23Z",
+              "first_launch_date": "2025-07-16T06:30:00Z"
+            },
+            "previous_flight_date": "2026-10-13T10:33:44Z",
+            "landing": {
+              "attempt": true,
+              "success": true,
+              "landing_location": {
+                "name": "Landing Zone 40",
+                "active": true,
+                "abbrev": "LZ-40",
+                "description": "Landing Pad at SLC-40 for Falcon 9 boosters. Built as an replacement for LZ-1 & LZ-2.",
+                "image": {
+                  "name": "LZ-40 at SLC-40",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/lz-40_at_slc-40_image_20260213111727.jpg",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/lz-40_at_slc-40_image_thumbnail_20260213111727.jpeg"
+                },
+                "successful_landings": 8,
+                "attempted_landings": 8,
+                "failed_landings": 0
+              }
+            }
+          }
+        ]
+      },
+      "mission": {
+        "name": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+        "description": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
+        "orbit": {
+          "name": "Low Earth Orbit",
+          "abbrev": "LEO"
+        }
+      }
+    },
     {
       "id": "460d9db7-eaf6-4cd9-b095-cff433534c09",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/460d9db7-eaf6-4cd9-b095-cff433534c09/",
@@ -1195,10 +1295,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 8,
-              "attempted_landings": 8,
-              "flights": 8,
-              "last_launch_date": "2026-10-13T10:33:44Z",
+              "successful_landings": 9,
+              "attempted_landings": 9,
+              "flights": 9,
+              "last_launch_date": "2026-11-29T15:47:23Z",
               "first_launch_date": "2025-07-16T06:30:00Z"
             },
             "previous_flight_date": "2026-07-30T07:10:19Z",
@@ -4304,10 +4404,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 8,
-              "attempted_landings": 8,
-              "flights": 8,
-              "last_launch_date": "2026-10-13T10:33:44Z",
+              "successful_landings": 9,
+              "attempted_landings": 9,
+              "flights": 9,
+              "last_launch_date": "2026-11-29T15:47:23Z",
               "first_launch_date": "2025-07-16T06:30:00Z"
             },
             "previous_flight_date": "2026-05-15T22:05:41Z",
@@ -7884,10 +7984,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 8,
-              "attempted_landings": 8,
-              "flights": 8,
-              "last_launch_date": "2026-10-13T10:33:44Z",
+              "successful_landings": 9,
+              "attempted_landings": 9,
+              "flights": 9,
+              "last_launch_date": "2026-11-29T15:47:23Z",
               "first_launch_date": "2025-07-16T06:30:00Z"
             },
             "previous_flight_date": "2026-01-28T04:53:16Z",
@@ -12857,10 +12957,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 8,
-              "attempted_landings": 8,
-              "flights": 8,
-              "last_launch_date": "2026-10-13T10:33:44Z",
+              "successful_landings": 9,
+              "attempted_landings": 9,
+              "flights": 9,
+              "last_launch_date": "2026-11-29T15:47:23Z",
               "first_launch_date": "2025-07-16T06:30:00Z"
             },
             "previous_flight_date": "2025-12-09T19:16:25Z",
@@ -14658,10 +14758,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 8,
-              "attempted_landings": 8,
-              "flights": 8,
-              "last_launch_date": "2026-10-13T10:33:44Z",
+              "successful_landings": 9,
+              "attempted_landings": 9,
+              "flights": 9,
+              "last_launch_date": "2026-11-29T15:47:23Z",
               "first_launch_date": "2025-07-16T06:30:00Z"
             },
             "previous_flight_date": "2025-11-11T03:21:30Z",
@@ -16248,10 +16348,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 8,
-              "attempted_landings": 8,
-              "flights": 8,
-              "last_launch_date": "2026-10-13T10:33:44Z",
+              "successful_landings": 9,
+              "attempted_landings": 9,
+              "flights": 9,
+              "last_launch_date": "2026-11-29T15:47:23Z",
               "first_launch_date": "2025-07-16T06:30:00Z"
             },
             "previous_flight_date": "2025-09-24T11:30:50Z",
@@ -18792,10 +18892,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 8,
-              "attempted_landings": 8,
-              "flights": 8,
-              "last_launch_date": "2026-10-13T10:33:44Z",
+              "successful_landings": 9,
+              "attempted_landings": 9,
+              "flights": 9,
+              "last_launch_date": "2026-11-29T15:47:23Z",
               "first_launch_date": "2025-07-16T06:30:00Z"
             },
             "previous_flight_date": "2025-07-16T06:30:00Z",
@@ -22506,10 +22606,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 8,
-              "attempted_landings": 8,
-              "flights": 8,
-              "last_launch_date": "2026-10-13T10:33:44Z",
+              "successful_landings": 9,
+              "attempted_landings": 9,
+              "flights": 9,
+              "last_launch_date": "2026-11-29T15:47:23Z",
               "first_launch_date": "2025-07-16T06:30:00Z"
             },
             "previous_flight_date": null,
