@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T08:38:55.704Z",
+  "updated_at": "2026-12-04T06:57:57.624Z",
   "count": 751,
   "launches": [
     {
@@ -566,11 +566,11 @@
               "serial_number": "Booster 22",
               "is_placeholder": false,
               "status": {
-                "id": 3,
-                "name": "active"
+                "id": 7,
+                "name": "destroyed"
               },
               "image": null,
-              "details": "Fourth Block 3 Super Heavy booster to fly with various enhancements including Raptor 3 engines, integrated interstage and 3 grid fins instead of 4 used. To be used on the 15th Starship flight test, the 2nd Starship flight to deploy satellites into stable Low Earth Orbit. It is the first Starship V3 booster to attempt landing back on its launch pad.",
+              "details": "Fourth Block 3 Super Heavy booster to fly with various enhancements including Raptor 3 engines, integrated interstage and 3 grid fins instead of 4 used. Used on the 15th Starship flight test, the 2nd Starship flight to deploy satellites into stable Low Earth Orbit. It was the first Starship V3 booster to attempt landing back on its launch pad, but the landing was aborted due to engine problems and it made a controlled splashdown offshore that destroyed it.",
               "successful_landings": 0,
               "attempted_landings": 1,
               "flights": 1,
