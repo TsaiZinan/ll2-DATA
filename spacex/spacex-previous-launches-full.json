@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:39:15.824Z",
+  "updated_at": "2026-12-05T08:46:44.997Z",
   "count": 752,
   "launches": [
     {
@@ -8,14 +8,14 @@
       "name": "Falcon 9 Block 5 | CHORUS",
       "response_mode": "detailed",
       "slug": "falcon-9-block-5-chorus",
-      "launch_designator": null,
+      "launch_designator": "2026-276",
       "status": {
         "id": 3,
         "name": "Launch Successful",
         "abbrev": "Success",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
-      "last_updated": "2026-12-04T18:58:58Z",
+      "last_updated": "2026-12-05T02:48:27Z",
       "net": "2026-12-04T12:55:00Z",
       "net_precision": {
         "id": 1,
