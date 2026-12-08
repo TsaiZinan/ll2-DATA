@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T00:18:48.237Z",
+  "updated_at": "2026-12-08T11:37:33.151Z",
   "count": 754,
   "launches": [
     {
@@ -8,14 +8,14 @@
       "name": "Falcon 9 Block 5 | OneWeb 21",
       "response_mode": "detailed",
       "slug": "falcon-9-block-5-oneweb-21",
-      "launch_designator": null,
+      "launch_designator": "2026-278",
       "status": {
         "id": 3,
         "name": "Launch Successful",
         "abbrev": "Success",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
-      "last_updated": "2026-12-07T19:54:10Z",
+      "last_updated": "2026-12-08T02:30:14Z",
       "net": "2026-12-07T15:50:00Z",
       "net_precision": {
         "id": 1,
