@@ -1,7 +1,107 @@
 {
-  "updated_at": "2026-12-13T09:00:58.696Z",
-  "count": 755,
+  "updated_at": "2026-12-14T15:14:01.478Z",
+  "count": 756,
   "launches": [
+    {
+      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/",
+      "name": "Falcon 9 Block 5 | USSF-321",
+      "slug": "falcon-9-block-5-ussf-321",
+      "launch_pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "latitude": 34.632,
+        "longitude": -120.611,
+        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
+        "location": {
+          "id": 11,
+          "name": "Vandenberg SFB, CA, USA",
+          "timezone_name": "America/Los_Angeles"
+        },
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA"
+        }
+      },
+      "mission_patches": [],
+      "first_stage_landing": {
+        "attempt": true,
+        "success": true,
+        "landing_location": {
+          "id": 1,
+          "name": "Of Course I Still Love You",
+          "abbrev": "OCISLY"
+        }
+      },
+      "net": "2026-12-14T02:10:58Z",
+      "status": {
+        "id": 3,
+        "name": "Launch Successful",
+        "abbrev": "Success",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
+      },
+      "rocket": {
+        "id": 9312,
+        "launcher_stage": [
+          {
+            "type": "Core",
+            "reused": true,
+            "launcher_flight_number": 8,
+            "launcher": {
+              "flight_proven": true,
+              "serial_number": "B1103",
+              "is_placeholder": false,
+              "status": {
+                "id": 3,
+                "name": "active"
+              },
+              "image": {
+                "id": 1736,
+                "name": "Falcon 9 liftoff from LC-39A",
+                "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+                "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+                "single_use": false
+              },
+              "details": "Falcon 9 booster.",
+              "successful_landings": 8,
+              "attempted_landings": 8,
+              "flights": 8,
+              "last_launch_date": "2026-12-14T02:10:58Z",
+              "first_launch_date": "2026-04-07T02:50:39Z"
+            },
+            "previous_flight_date": "2026-11-12T04:36:30Z",
+            "landing": {
+              "attempt": true,
+              "success": true,
+              "landing_location": {
+                "name": "Of Course I Still Love You",
+                "active": true,
+                "abbrev": "OCISLY",
+                "description": "The second ASDS barge, Of Course I Still Love You (OCISLY) services launches in the Pacific Ocean and was the site of the first landing of a SpaceX Falcon 9 first stage during CRS-8, the launch of a Dragon spacecraft to the International Space Station.",
+                "image": {
+                  "name": "OCISLY empty",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ocisly_empty_image_20240310164323.png",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ocisly_empty_image_thumbnail_20240310164323.png"
+                },
+                "successful_landings": 239,
+                "attempted_landings": 247,
+                "failed_landings": 8
+              }
+            }
+          }
+        ]
+      },
+      "mission": {
+        "name": "USSF-321",
+        "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
+        "orbit": {
+          "name": "Polar Orbit",
+          "abbrev": "PO"
+        }
+      }
+    },
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
@@ -407,7 +507,7 @@
       },
       "mission": {
         "name": "CHORUS",
-        "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivaled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY.",
+        "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivaled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY/Rose, an experimental communication satellite for Amazon's Kuiper Government Solutions to demonstrate data relay capabilities for NASA as a potential replacement for the Tracking and Data Relay Satellites (TDRS).",
         "orbit": {
           "name": "Low Earth Orbit",
           "abbrev": "LEO"
@@ -981,7 +1081,13 @@
                 "id": 7,
                 "name": "destroyed"
               },
-              "image": null,
+              "image": {
+                "id": 2863,
+                "name": "Starship Booster 22 being lifted on pad",
+                "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_booste_image_20261213170737.jpg",
+                "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_booste_image_thumbnail_20261213170737.jpeg",
+                "single_use": true
+              },
               "details": "Fourth Block 3 Super Heavy booster to fly with various enhancements including Raptor 3 engines, integrated interstage and 3 grid fins instead of 4 used. Used on the 15th Starship flight test, the 2nd Starship flight to deploy satellites into stable Low Earth Orbit. It was the first Starship V3 booster to attempt landing back on its launch pad, but the landing was aborted due to engine problems and it made a controlled splashdown offshore that destroyed it.",
               "successful_landings": 0,
               "attempted_landings": 1,
@@ -1083,10 +1189,10 @@
                 "single_use": false
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 7,
-              "attempted_landings": 7,
-              "flights": 7,
-              "last_launch_date": "2026-11-12T04:36:30Z",
+              "successful_landings": 8,
+              "attempted_landings": 8,
+              "flights": 8,
+              "last_launch_date": "2026-12-14T02:10:58Z",
               "first_launch_date": "2026-04-07T02:50:39Z"
             },
             "previous_flight_date": "2026-10-10T07:39:44Z",
@@ -2019,10 +2125,10 @@
                 "single_use": false
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 7,
-              "attempted_landings": 7,
-              "flights": 7,
-              "last_launch_date": "2026-11-12T04:36:30Z",
+              "successful_landings": 8,
+              "attempted_landings": 8,
+              "flights": 8,
+              "last_launch_date": "2026-12-14T02:10:58Z",
               "first_launch_date": "2026-04-07T02:50:39Z"
             },
             "previous_flight_date": "2026-08-12T04:46:47Z",
@@ -2527,7 +2633,13 @@
                 "id": 4,
                 "name": "lost"
               },
-              "image": null,
+              "image": {
+                "id": 2864,
+                "name": "Starship Booster 21 on launch pad",
+                "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_booste_image_20261213170848.jpg",
+                "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_booste_image_thumbnail_20261213170849.jpeg",
+                "single_use": true
+              },
               "details": "Third Block 3 Super Heavy booster to fly with various enhancements including Raptor 3 engines, integrated interstage and 3 grid fins instead of 4 used. To be used on the 14th Starship flight test, the first Starship flight to deploy satellites into stable Low Earth Orbit.\r\n\r\nLost to the ocean after a successful soft splashdown.",
               "successful_landings": 1,
               "attempted_landings": 1,
@@ -4281,10 +4393,10 @@
                 "single_use": false
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 7,
-              "attempted_landings": 7,
-              "flights": 7,
-              "last_launch_date": "2026-11-12T04:36:30Z",
+              "successful_landings": 8,
+              "attempted_landings": 8,
+              "flights": 8,
+              "last_launch_date": "2026-12-14T02:10:58Z",
               "first_launch_date": "2026-04-07T02:50:39Z"
             },
             "previous_flight_date": "2026-07-16T20:32:36Z",
@@ -5120,7 +5232,13 @@
                 "id": 7,
                 "name": "destroyed"
               },
-              "image": null,
+              "image": {
+                "id": 2865,
+                "name": "Starship Booster 20 roll out to launch pad",
+                "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_booste_image_20261213171107.jpg",
+                "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_booste_image_thumbnail_20261213171107.jpeg",
+                "single_use": true
+              },
               "details": "Second Block 3 Super Heavy booster to fly with various enhancements including Raptor 3 engines, integrated interstage and 3 grid fins instead of 4 used. Used on the 13th Starship flight test. It was lost at splashdown, having completed a nominal boostback burn, but performed its landing burn with fewer engines than planned.",
               "successful_landings": 0,
               "attempted_landings": 1,
@@ -5440,10 +5558,10 @@
                 "single_use": false
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 7,
-              "attempted_landings": 7,
-              "flights": 7,
-              "last_launch_date": "2026-11-12T04:36:30Z",
+              "successful_landings": 8,
+              "attempted_landings": 8,
+              "flights": 8,
+              "last_launch_date": "2026-12-14T02:10:58Z",
               "first_launch_date": "2026-04-07T02:50:39Z"
             },
             "previous_flight_date": "2026-06-19T08:50:45Z",
@@ -6806,10 +6924,10 @@
                 "single_use": false
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 7,
-              "attempted_landings": 7,
-              "flights": 7,
-              "last_launch_date": "2026-11-12T04:36:30Z",
+              "successful_landings": 8,
+              "attempted_landings": 8,
+              "flights": 8,
+              "last_launch_date": "2026-12-14T02:10:58Z",
               "first_launch_date": "2026-04-07T02:50:39Z"
             },
             "previous_flight_date": "2026-05-20T02:46:19Z",
@@ -8390,10 +8508,10 @@
                 "single_use": false
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 7,
-              "attempted_landings": 7,
-              "flights": 7,
-              "last_launch_date": "2026-11-12T04:36:30Z",
+              "successful_landings": 8,
+              "attempted_landings": 8,
+              "flights": 8,
+              "last_launch_date": "2026-12-14T02:10:58Z",
               "first_launch_date": "2026-04-07T02:50:39Z"
             },
             "previous_flight_date": "2026-04-07T02:50:39Z",
@@ -10178,10 +10296,10 @@
                 "single_use": false
               },
               "details": "Falcon 9 booster.",
-              "successful_landings": 7,
-              "attempted_landings": 7,
-              "flights": 7,
-              "last_launch_date": "2026-11-12T04:36:30Z",
+              "successful_landings": 8,
+              "attempted_landings": 8,
+              "flights": 8,
+              "last_launch_date": "2026-12-14T02:10:58Z",
               "first_launch_date": "2026-04-07T02:50:39Z"
             },
             "previous_flight_date": null,
