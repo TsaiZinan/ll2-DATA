@@ -1,7 +1,107 @@
 {
-  "updated_at": "2026-12-21T16:35:48.028Z",
-  "count": 758,
+  "updated_at": "2026-12-21T23:26:50.445Z",
+  "count": 759,
   "launches": [
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "slug": "starship-starlink-group-31-3-starship-flight-16",
+      "launch_pad": {
+        "id": 235,
+        "name": "Orbital Launch Pad 2",
+        "latitude": 25.99677,
+        "longitude": -97.15799,
+        "map_url": "https://www.google.com/maps?q=25.996770,-97.157990",
+        "location": {
+          "id": 143,
+          "name": "SpaceX Starbase, TX, USA",
+          "timezone_name": "America/Chicago"
+        },
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA"
+        }
+      },
+      "mission_patches": [
+        {
+          "id": 773,
+          "name": "Starship IFT patch",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/starship2520if_mission_patch_20230414221655.png"
+        }
+      ],
+      "first_stage_landing": {
+        "attempt": true,
+        "success": true,
+        "landing_location": {
+          "id": 53,
+          "name": "Orbital Launch Mount B",
+          "abbrev": "OLM-B"
+        }
+      },
+      "net": "2026-12-21T21:13:56Z",
+      "status": {
+        "id": 9,
+        "name": "Payload Deployed",
+        "abbrev": "Deployed",
+        "description": "Deployment of the payload(s) has been confirmed."
+      },
+      "rocket": {
+        "id": 9314,
+        "launcher_stage": [
+          {
+            "type": "Core",
+            "reused": false,
+            "launcher_flight_number": 1,
+            "launcher": {
+              "flight_proven": false,
+              "serial_number": "Booster 23",
+              "is_placeholder": false,
+              "status": {
+                "id": 3,
+                "name": "active"
+              },
+              "image": null,
+              "details": "Fifth Block 3 Super Heavy booster to fly with various enhancements including Raptor 3 engines, integrated interstage and 3 grid fins instead of 4 used. To be used on the 16th Starship flight test, the 3rd Starship flight to deploy Starlink satellites into Low Earth Orbit.",
+              "successful_landings": 1,
+              "attempted_landings": 1,
+              "flights": 0,
+              "last_launch_date": "2026-12-21T21:13:56Z",
+              "first_launch_date": "2026-12-21T21:13:56Z"
+            },
+            "previous_flight_date": null,
+            "landing": {
+              "attempt": true,
+              "success": true,
+              "landing_location": {
+                "name": "Orbital Launch Mount B",
+                "active": true,
+                "abbrev": "OLM-B",
+                "description": "",
+                "image": {
+                  "name": "OLM-A tower and catch arms",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/olm-a_tower_and_image_20240920094424.jpg",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/olm-a_tower_and_image_thumbnail_20240920094424.jpeg"
+                },
+                "successful_landings": 1,
+                "attempted_landings": 2,
+                "failed_landings": 1
+              }
+            }
+          }
+        ]
+      },
+      "mission": {
+        "name": "Starlink Group 31-3 (Starship Flight 16)",
+        "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
+        "orbit": {
+          "name": "Low Earth Orbit",
+          "abbrev": "LEO"
+        }
+      }
+    },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
