@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22T16:29:21.379Z",
+  "updated_at": "2026-12-22T21:48:59.905Z",
   "count": 759,
   "launches": [
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
       "slug": "starship-starlink-group-31-3-starship-flight-16",
       "launch_pad": {
@@ -43,10 +43,10 @@
       },
       "net": "2026-12-21T21:13:57Z",
       "status": {
-        "id": 9,
-        "name": "Payload Deployed",
-        "abbrev": "Deployed",
-        "description": "Deployment of the payload(s) has been confirmed."
+        "id": 3,
+        "name": "Launch Successful",
+        "abbrev": "Success",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
       "rocket": {
         "id": 9314,
@@ -56,7 +56,7 @@
             "reused": false,
             "launcher_flight_number": 1,
             "launcher": {
-              "flight_proven": false,
+              "flight_proven": true,
               "serial_number": "Booster 23",
               "is_placeholder": false,
               "status": {
@@ -67,7 +67,7 @@
               "details": "Fifth Block 3 Super Heavy booster to fly with various enhancements including Raptor 3 engines, integrated interstage and 3 grid fins instead of 4 used. To be used on the 16th Starship flight test, the 3rd Starship flight to deploy Starlink satellites into Low Earth Orbit.",
               "successful_landings": 1,
               "attempted_landings": 1,
-              "flights": 0,
+              "flights": 1,
               "last_launch_date": "2026-12-21T21:13:57Z",
               "first_launch_date": "2026-12-21T21:13:57Z"
             },
@@ -104,7 +104,7 @@
     },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json",
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
       "slug": "falcon-9-block-5-amazon-leo-lf-04",
       "launch_pad": {
@@ -204,7 +204,7 @@
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/?format=json",
       "name": "Falcon 9 Block 5 | USSF-491",
       "slug": "falcon-9-block-5-ussf-491",
       "launch_pad": {
@@ -15616,7 +15616,7 @@
     },
     {
       "id": "c203e807-0955-4e32-abfe-d5c71cdf5c31",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c203e807-0955-4e32-abfe-d5c71cdf5c31/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c203e807-0955-4e32-abfe-d5c71cdf5c31/?format=json",
       "name": "Falcon 9 Block 5 | NROL-77",
       "slug": "falcon-9-block-5-nrol-77",
       "launch_pad": {
@@ -79061,7 +79061,7 @@
     },
     {
       "id": "7cea85fa-b373-4896-83ae-2629f4030806",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7cea85fa-b373-4896-83ae-2629f4030806/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7cea85fa-b373-4896-83ae-2629f4030806/?format=json",
       "name": "Falcon 9 Full Thrust | Orbcomm OG2 Mission 2",
       "slug": "falcon-9-full-thrust-orbcomm-og2-mission-2",
       "launch_pad": {
