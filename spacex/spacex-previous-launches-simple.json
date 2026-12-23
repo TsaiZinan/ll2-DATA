@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22T21:48:59.905Z",
+  "updated_at": "2026-12-23T11:59:10.866Z",
   "count": 759,
   "launches": [
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
       "slug": "starship-starlink-group-31-3-starship-flight-16",
       "launch_pad": {
@@ -63,8 +63,14 @@
                 "id": 3,
                 "name": "active"
               },
-              "image": null,
-              "details": "Fifth Block 3 Super Heavy booster to fly with various enhancements including Raptor 3 engines, integrated interstage and 3 grid fins instead of 4 used. To be used on the 16th Starship flight test, the 3rd Starship flight to deploy Starlink satellites into Low Earth Orbit.",
+              "image": {
+                "id": 2867,
+                "name": "Booster 23 landing on Starbase pad on Starlink Group 31-3",
+                "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/booster_23_land_image_20261223004655.jpg",
+                "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/booster_23_land_image_thumbnail_20261223004656.jpeg",
+                "single_use": true
+              },
+              "details": "Fifth Block 3 Super Heavy booster to fly with various enhancements including Raptor 3 engines, integrated interstage and 3 grid fins instead of 4 used. Used on the 16th Starship flight test, the 3rd Starship flight to deploy Starlink satellites into Low Earth Orbit. Became the 1st Block 3 Super Heavy booster to successfully return to its launch site, in the first ever successful orbital launch with full hardware recovery.",
               "successful_landings": 1,
               "attempted_landings": 1,
               "flights": 1,
@@ -104,7 +110,7 @@
     },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
       "slug": "falcon-9-block-5-amazon-leo-lf-04",
       "launch_pad": {
@@ -204,7 +210,7 @@
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/",
       "name": "Falcon 9 Block 5 | USSF-491",
       "slug": "falcon-9-block-5-ussf-491",
       "launch_pad": {
@@ -2940,7 +2946,7 @@
                 "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_booste_image_thumbnail_20261213170849.jpeg",
                 "single_use": true
               },
-              "details": "Third Block 3 Super Heavy booster to fly with various enhancements including Raptor 3 engines, integrated interstage and 3 grid fins instead of 4 used. To be used on the 14th Starship flight test, the first Starship flight to deploy satellites into stable Low Earth Orbit.\r\n\r\nLost to the ocean after a successful soft splashdown.",
+              "details": "Third Block 3 Super Heavy booster to fly with various enhancements including Raptor 3 engines, integrated interstage and 3 grid fins instead of 4 used. Used on the 14th Starship flight test, the first Starship flight to deploy satellites into Low Earth Orbit.\r\n\r\nLost to the ocean after a successful soft splashdown.",
               "successful_landings": 1,
               "attempted_landings": 1,
               "flights": 1,
@@ -15616,7 +15622,7 @@
     },
     {
       "id": "c203e807-0955-4e32-abfe-d5c71cdf5c31",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c203e807-0955-4e32-abfe-d5c71cdf5c31/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c203e807-0955-4e32-abfe-d5c71cdf5c31/",
       "name": "Falcon 9 Block 5 | NROL-77",
       "slug": "falcon-9-block-5-nrol-77",
       "launch_pad": {
@@ -37400,7 +37406,7 @@
                 "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/booster_12_duri_image_thumbnail_20241013170814.jpeg",
                 "single_use": true
               },
-              "details": "Super Heavy booster used for the fifth Starship integrated flight test.\r\n\r\nFirst Super Heavy sucessfully caught.",
+              "details": "Super Heavy booster used for the fifth Starship integrated flight test.\r\n\r\nFirst Super Heavy booster successfully returning to its launch site by being caught on the launch pad tower's arms.",
               "successful_landings": 1,
               "attempted_landings": 1,
               "flights": 1,
@@ -79061,7 +79067,7 @@
     },
     {
       "id": "7cea85fa-b373-4896-83ae-2629f4030806",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7cea85fa-b373-4896-83ae-2629f4030806/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7cea85fa-b373-4896-83ae-2629f4030806/",
       "name": "Falcon 9 Full Thrust | Orbcomm OG2 Mission 2",
       "slug": "falcon-9-full-thrust-orbcomm-og2-mission-2",
       "launch_pad": {
