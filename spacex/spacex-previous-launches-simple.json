@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:27:20.817Z",
+  "updated_at": "2026-12-24T01:07:58.049Z",
   "count": 759,
   "launches": [
     {
@@ -69425,7 +69425,7 @@
     },
     {
       "id": "145b2935-8b72-44b2-8bda-4c27887721fd",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/145b2935-8b72-44b2-8bda-4c27887721fd/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/145b2935-8b72-44b2-8bda-4c27887721fd/",
       "name": "Falcon 9 Block 5 | Starlink 15",
       "slug": "falcon-9-block-5-starlink-15",
       "launch_pad": {
@@ -80551,7 +80551,7 @@
     },
     {
       "id": "e12d20b3-8b5c-4dcf-a635-f6106ee784bc",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e12d20b3-8b5c-4dcf-a635-f6106ee784bc/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e12d20b3-8b5c-4dcf-a635-f6106ee784bc/",
       "name": "Falcon 9 v1.1 | CASSIOPE",
       "slug": "falcon-9-v11-cassiope",
       "launch_pad": {
