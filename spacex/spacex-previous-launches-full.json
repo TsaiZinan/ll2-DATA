@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:07:57.669Z",
+  "updated_at": "2026-12-24T09:48:23.337Z",
   "count": 759,
   "launches": [
     {
@@ -285825,7 +285825,7 @@
     },
     {
       "id": "bea05b91-9cfa-48da-8fe0-c85c902f25ee",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/bea05b91-9cfa-48da-8fe0-c85c902f25ee/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/bea05b91-9cfa-48da-8fe0-c85c902f25ee/?format=api",
       "name": "Falcon 9 Block 5 | Starlink Group 6-90",
       "response_mode": "detailed",
       "slug": "falcon-9-block-5-starlink-group-6-90",
@@ -285869,7 +285869,7 @@
       "launch_service_provider": {
         "response_mode": "normal",
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+        "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
         "name": "SpaceX",
         "abbrev": "SpX",
         "type": {
@@ -286045,7 +286045,7 @@
         "configuration": {
           "response_mode": "detailed",
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/",
+          "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/?format=api",
           "name": "Falcon 9",
           "families": [
             {
@@ -286056,7 +286056,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -286250,7 +286250,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -286430,7 +286430,7 @@
                   {
                     "response_mode": "normal",
                     "id": 121,
-                    "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                    "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                     "name": "SpaceX",
                     "abbrev": "SpX",
                     "type": {
@@ -286524,7 +286524,7 @@
           "manufacturer": {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -286699,7 +286699,7 @@
             {
               "response_mode": "normal",
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.3.0/programs/5/",
+              "url": "https://ll.thespacedevs.com/2.3.0/programs/5/?format=api",
               "name": "Commercial Crew Program",
               "image": {
                 "id": 1869,
@@ -286723,7 +286723,7 @@
                 {
                   "response_mode": "list",
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/?format=api",
                   "name": "Boeing",
                   "abbrev": "BA",
                   "type": {
@@ -286734,7 +286734,7 @@
                 {
                   "response_mode": "list",
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=api",
                   "name": "National Aeronautics and Space Administration",
                   "abbrev": "NASA",
                   "type": {
@@ -286745,7 +286745,7 @@
                 {
                   "response_mode": "list",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -286765,7 +286765,7 @@
             {
               "response_mode": "normal",
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.3.0/programs/11/",
+              "url": "https://ll.thespacedevs.com/2.3.0/programs/11/?format=api",
               "name": "Commercial Resupply Services",
               "image": {
                 "id": 1878,
@@ -286789,7 +286789,7 @@
                 {
                   "response_mode": "list",
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=api",
                   "name": "National Aeronautics and Space Administration",
                   "abbrev": "NASA",
                   "type": {
@@ -286800,7 +286800,7 @@
                 {
                   "response_mode": "list",
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/?format=api",
                   "name": "Northrop Grumman Space Systems",
                   "abbrev": "NGSS",
                   "type": {
@@ -286811,7 +286811,7 @@
                 {
                   "response_mode": "list",
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/?format=api",
                   "name": "Sierra Nevada Corporation",
                   "abbrev": "SNC",
                   "type": {
@@ -286822,7 +286822,7 @@
                 {
                   "response_mode": "list",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -286893,7 +286893,7 @@
             "launcher": {
               "response_mode": "normal",
               "id": 126,
-              "url": "https://ll.thespacedevs.com/2.3.0/launchers/126/",
+              "url": "https://ll.thespacedevs.com/2.3.0/launchers/126/?format=api",
               "flight_proven": true,
               "serial_number": "B1083",
               "is_placeholder": false,
@@ -286928,7 +286928,7 @@
             "turn_around_time": "P43DT5H26M",
             "landing": {
               "id": 1748,
-              "url": "https://ll.thespacedevs.com/2.3.0/landings/1748/",
+              "url": "https://ll.thespacedevs.com/2.3.0/landings/1748/?format=api",
               "attempt": true,
               "success": true,
               "description": "The Falcon 9 first stage B1083 has landed on ASDS JRTI after its 16th flight.",
@@ -287001,7 +287001,7 @@
             },
             "previous_flight": {
               "id": "94ec1605-bd9c-47fa-9f36-69148ee4e370",
-              "url": "https://ll.thespacedevs.com/2.3.0/launches/94ec1605-bd9c-47fa-9f36-69148ee4e370/",
+              "url": "https://ll.thespacedevs.com/2.3.0/launches/94ec1605-bd9c-47fa-9f36-69148ee4e370/?format=api",
               "name": "Falcon 9 Block 5 | Starlink Group 10-37"
             }
           }
@@ -287029,7 +287029,7 @@
           {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -287206,13 +287206,13 @@
       },
       "pad": {
         "id": 80,
-        "url": "https://ll.thespacedevs.com/2.3.0/pads/80/",
+        "url": "https://ll.thespacedevs.com/2.3.0/pads/80/?format=api",
         "active": true,
         "agencies": [
           {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -287320,7 +287320,7 @@
         "location": {
           "response_mode": "normal",
           "id": 12,
-          "url": "https://ll.thespacedevs.com/2.3.0/locations/12/",
+          "url": "https://ll.thespacedevs.com/2.3.0/locations/12/?format=api",
           "name": "Cape Canaveral SFS, FL, USA",
           "celestial_body": {
             "response_mode": "normal",
@@ -287397,7 +287397,7 @@
         {
           "response_mode": "normal",
           "id": 25,
-          "url": "https://ll.thespacedevs.com/2.3.0/programs/25/",
+          "url": "https://ll.thespacedevs.com/2.3.0/programs/25/?format=api",
           "name": "Starlink",
           "image": {
             "id": 1890,
@@ -287421,7 +287421,7 @@
             {
               "response_mode": "list",
               "id": 121,
-              "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+              "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
               "name": "SpaceX",
               "abbrev": "SpX",
               "type": {
@@ -287441,7 +287441,7 @@
               "agency": {
                 "response_mode": "list",
                 "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                 "name": "SpaceX",
                 "abbrev": "SpX",
                 "type": {
@@ -287762,7 +287762,7 @@
           "agency": {
             "response_mode": "list",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -287776,7 +287776,7 @@
     },
     {
       "id": "a5f8ab2c-6a2c-4b83-a866-e6cd5bf63545",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a5f8ab2c-6a2c-4b83-a866-e6cd5bf63545/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a5f8ab2c-6a2c-4b83-a866-e6cd5bf63545/?format=api",
       "name": "Falcon 9 Block 5 | Starlink Group 15-11",
       "response_mode": "detailed",
       "slug": "falcon-9-block-5-starlink-group-15-11",
@@ -287820,7 +287820,7 @@
       "launch_service_provider": {
         "response_mode": "normal",
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+        "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
         "name": "SpaceX",
         "abbrev": "SpX",
         "type": {
@@ -287996,7 +287996,7 @@
         "configuration": {
           "response_mode": "detailed",
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/",
+          "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/?format=api",
           "name": "Falcon 9",
           "families": [
             {
@@ -288007,7 +288007,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -288201,7 +288201,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -288381,7 +288381,7 @@
                   {
                     "response_mode": "normal",
                     "id": 121,
-                    "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                    "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                     "name": "SpaceX",
                     "abbrev": "SpX",
                     "type": {
@@ -288475,7 +288475,7 @@
           "manufacturer": {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -288650,7 +288650,7 @@
             {
               "response_mode": "normal",
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.3.0/programs/5/",
+              "url": "https://ll.thespacedevs.com/2.3.0/programs/5/?format=api",
               "name": "Commercial Crew Program",
               "image": {
                 "id": 1869,
@@ -288674,7 +288674,7 @@
                 {
                   "response_mode": "list",
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/?format=api",
                   "name": "Boeing",
                   "abbrev": "BA",
                   "type": {
@@ -288685,7 +288685,7 @@
                 {
                   "response_mode": "list",
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=api",
                   "name": "National Aeronautics and Space Administration",
                   "abbrev": "NASA",
                   "type": {
@@ -288696,7 +288696,7 @@
                 {
                   "response_mode": "list",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -288716,7 +288716,7 @@
             {
               "response_mode": "normal",
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.3.0/programs/11/",
+              "url": "https://ll.thespacedevs.com/2.3.0/programs/11/?format=api",
               "name": "Commercial Resupply Services",
               "image": {
                 "id": 1878,
@@ -288740,7 +288740,7 @@
                 {
                   "response_mode": "list",
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=api",
                   "name": "National Aeronautics and Space Administration",
                   "abbrev": "NASA",
                   "type": {
@@ -288751,7 +288751,7 @@
                 {
                   "response_mode": "list",
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/?format=api",
                   "name": "Northrop Grumman Space Systems",
                   "abbrev": "NGSS",
                   "type": {
@@ -288762,7 +288762,7 @@
                 {
                   "response_mode": "list",
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/?format=api",
                   "name": "Sierra Nevada Corporation",
                   "abbrev": "SNC",
                   "type": {
@@ -288773,7 +288773,7 @@
                 {
                   "response_mode": "list",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -288844,7 +288844,7 @@
             "launcher": {
               "response_mode": "normal",
               "id": 125,
-              "url": "https://ll.thespacedevs.com/2.3.0/launchers/125/",
+              "url": "https://ll.thespacedevs.com/2.3.0/launchers/125/?format=api",
               "flight_proven": true,
               "serial_number": "B1082",
               "is_placeholder": false,
@@ -288879,7 +288879,7 @@
             "turn_around_time": "P43DT10H56M41S",
             "landing": {
               "id": 1744,
-              "url": "https://ll.thespacedevs.com/2.3.0/landings/1744/",
+              "url": "https://ll.thespacedevs.com/2.3.0/landings/1744/?format=api",
               "attempt": true,
               "success": true,
               "description": "The Falcon 9 first stage B1082 has landed on ASDS OCISLY after its 18th flight.",
@@ -288952,7 +288952,7 @@
             },
             "previous_flight": {
               "id": "22eb6520-2a51-4f60-b1b8-41a6bf711768",
-              "url": "https://ll.thespacedevs.com/2.3.0/launches/22eb6520-2a51-4f60-b1b8-41a6bf711768/",
+              "url": "https://ll.thespacedevs.com/2.3.0/launches/22eb6520-2a51-4f60-b1b8-41a6bf711768/?format=api",
               "name": "Falcon 9 Block 5 | Starlink Group 11-21"
             }
           }
@@ -288980,7 +288980,7 @@
           {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -289157,7 +289157,7 @@
       },
       "pad": {
         "id": 16,
-        "url": "https://ll.thespacedevs.com/2.3.0/pads/16/",
+        "url": "https://ll.thespacedevs.com/2.3.0/pads/16/?format=api",
         "active": true,
         "agencies": [],
         "name": "Space Launch Complex 4E",
@@ -289197,7 +289197,7 @@
         "location": {
           "response_mode": "normal",
           "id": 11,
-          "url": "https://ll.thespacedevs.com/2.3.0/locations/11/",
+          "url": "https://ll.thespacedevs.com/2.3.0/locations/11/?format=api",
           "name": "Vandenberg SFB, CA, USA",
           "celestial_body": {
             "response_mode": "normal",
@@ -289274,7 +289274,7 @@
         {
           "response_mode": "normal",
           "id": 25,
-          "url": "https://ll.thespacedevs.com/2.3.0/programs/25/",
+          "url": "https://ll.thespacedevs.com/2.3.0/programs/25/?format=api",
           "name": "Starlink",
           "image": {
             "id": 1890,
@@ -289298,7 +289298,7 @@
             {
               "response_mode": "list",
               "id": 121,
-              "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+              "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
               "name": "SpaceX",
               "abbrev": "SpX",
               "type": {
@@ -289318,7 +289318,7 @@
               "agency": {
                 "response_mode": "list",
                 "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                 "name": "SpaceX",
                 "abbrev": "SpX",
                 "type": {
@@ -289618,7 +289618,7 @@
           "agency": {
             "response_mode": "list",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -289632,7 +289632,7 @@
     },
     {
       "id": "c203e807-0955-4e32-abfe-d5c71cdf5c31",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c203e807-0955-4e32-abfe-d5c71cdf5c31/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c203e807-0955-4e32-abfe-d5c71cdf5c31/?format=api",
       "name": "Falcon 9 Block 5 | NROL-77",
       "response_mode": "detailed",
       "slug": "falcon-9-block-5-nrol-77",
@@ -289676,7 +289676,7 @@
       "launch_service_provider": {
         "response_mode": "normal",
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+        "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
         "name": "SpaceX",
         "abbrev": "SpX",
         "type": {
@@ -289852,7 +289852,7 @@
         "configuration": {
           "response_mode": "detailed",
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/",
+          "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/?format=api",
           "name": "Falcon 9",
           "families": [
             {
@@ -289863,7 +289863,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -290057,7 +290057,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -290237,7 +290237,7 @@
                   {
                     "response_mode": "normal",
                     "id": 121,
-                    "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                    "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                     "name": "SpaceX",
                     "abbrev": "SpX",
                     "type": {
@@ -290331,7 +290331,7 @@
           "manufacturer": {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -290506,7 +290506,7 @@
             {
               "response_mode": "normal",
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.3.0/programs/5/",
+              "url": "https://ll.thespacedevs.com/2.3.0/programs/5/?format=api",
               "name": "Commercial Crew Program",
               "image": {
                 "id": 1869,
@@ -290530,7 +290530,7 @@
                 {
                   "response_mode": "list",
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/?format=api",
                   "name": "Boeing",
                   "abbrev": "BA",
                   "type": {
@@ -290541,7 +290541,7 @@
                 {
                   "response_mode": "list",
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=api",
                   "name": "National Aeronautics and Space Administration",
                   "abbrev": "NASA",
                   "type": {
@@ -290552,7 +290552,7 @@
                 {
                   "response_mode": "list",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -290572,7 +290572,7 @@
             {
               "response_mode": "normal",
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.3.0/programs/11/",
+              "url": "https://ll.thespacedevs.com/2.3.0/programs/11/?format=api",
               "name": "Commercial Resupply Services",
               "image": {
                 "id": 1878,
@@ -290596,7 +290596,7 @@
                 {
                   "response_mode": "list",
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=api",
                   "name": "National Aeronautics and Space Administration",
                   "abbrev": "NASA",
                   "type": {
@@ -290607,7 +290607,7 @@
                 {
                   "response_mode": "list",
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/?format=api",
                   "name": "Northrop Grumman Space Systems",
                   "abbrev": "NGSS",
                   "type": {
@@ -290618,7 +290618,7 @@
                 {
                   "response_mode": "list",
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/?format=api",
                   "name": "Sierra Nevada Corporation",
                   "abbrev": "SNC",
                   "type": {
@@ -290629,7 +290629,7 @@
                 {
                   "response_mode": "list",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -290700,7 +290700,7 @@
             "launcher": {
               "response_mode": "normal",
               "id": 197,
-              "url": "https://ll.thespacedevs.com/2.3.0/launchers/197/",
+              "url": "https://ll.thespacedevs.com/2.3.0/launchers/197/?format=api",
               "flight_proven": true,
               "serial_number": "B1096",
               "is_placeholder": false,
@@ -290735,7 +290735,7 @@
             "turn_around_time": "P28DT15H54M55S",
             "landing": {
               "id": 1745,
-              "url": "https://ll.thespacedevs.com/2.3.0/landings/1745/",
+              "url": "https://ll.thespacedevs.com/2.3.0/landings/1745/?format=api",
               "attempt": true,
               "success": true,
               "description": "The Falcon 9 first stage B1096 has landed back at the launch site at Landing Zone 2 (LZ-2) after its 4th flight.",
@@ -290749,7 +290749,7 @@
                 "location": {
                   "response_mode": "normal",
                   "id": 12,
-                  "url": "https://ll.thespacedevs.com/2.3.0/locations/12/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/locations/12/?format=api",
                   "name": "Cape Canaveral SFS, FL, USA",
                   "active": true,
                   "country": {
@@ -290844,7 +290844,7 @@
             },
             "previous_flight": {
               "id": "a63253be-6084-4151-81db-57fe4d13b164",
-              "url": "https://ll.thespacedevs.com/2.3.0/launches/a63253be-6084-4151-81db-57fe4d13b164/",
+              "url": "https://ll.thespacedevs.com/2.3.0/launches/a63253be-6084-4151-81db-57fe4d13b164/?format=api",
               "name": "Falcon 9 Block 5 | Starlink Group 6-87"
             }
           }
@@ -290872,7 +290872,7 @@
           {
             "response_mode": "normal",
             "id": 181,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/?format=api",
             "name": "National Reconnaissance Office",
             "abbrev": "NRO",
             "type": {
@@ -290938,13 +290938,13 @@
       },
       "pad": {
         "id": 80,
-        "url": "https://ll.thespacedevs.com/2.3.0/pads/80/",
+        "url": "https://ll.thespacedevs.com/2.3.0/pads/80/?format=api",
         "active": true,
         "agencies": [
           {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -291052,7 +291052,7 @@
         "location": {
           "response_mode": "normal",
           "id": 12,
-          "url": "https://ll.thespacedevs.com/2.3.0/locations/12/",
+          "url": "https://ll.thespacedevs.com/2.3.0/locations/12/?format=api",
           "name": "Cape Canaveral SFS, FL, USA",
           "celestial_body": {
             "response_mode": "normal",
@@ -291511,7 +291511,7 @@
           "agency": {
             "response_mode": "list",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -291529,7 +291529,7 @@
           "agency": {
             "response_mode": "list",
             "id": 181,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/?format=api",
             "name": "National Reconnaissance Office",
             "abbrev": "NRO",
             "type": {
@@ -291543,7 +291543,7 @@
     },
     {
       "id": "c1fb73cf-ad9a-4305-bd11-d61fff369afe",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c1fb73cf-ad9a-4305-bd11-d61fff369afe/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c1fb73cf-ad9a-4305-bd11-d61fff369afe/?format=api",
       "name": "Falcon 9 Block 5 | Starlink Group 6-92",
       "response_mode": "detailed",
       "slug": "falcon-9-block-5-starlink-group-6-92",
@@ -291587,7 +291587,7 @@
       "launch_service_provider": {
         "response_mode": "normal",
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+        "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
         "name": "SpaceX",
         "abbrev": "SpX",
         "type": {
@@ -291763,7 +291763,7 @@
         "configuration": {
           "response_mode": "detailed",
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/",
+          "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/?format=api",
           "name": "Falcon 9",
           "families": [
             {
@@ -291774,7 +291774,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -291968,7 +291968,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -292148,7 +292148,7 @@
                   {
                     "response_mode": "normal",
                     "id": 121,
-                    "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                    "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                     "name": "SpaceX",
                     "abbrev": "SpX",
                     "type": {
@@ -292242,7 +292242,7 @@
           "manufacturer": {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -292417,7 +292417,7 @@
             {
               "response_mode": "normal",
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.3.0/programs/5/",
+              "url": "https://ll.thespacedevs.com/2.3.0/programs/5/?format=api",
               "name": "Commercial Crew Program",
               "image": {
                 "id": 1869,
@@ -292441,7 +292441,7 @@
                 {
                   "response_mode": "list",
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/?format=api",
                   "name": "Boeing",
                   "abbrev": "BA",
                   "type": {
@@ -292452,7 +292452,7 @@
                 {
                   "response_mode": "list",
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=api",
                   "name": "National Aeronautics and Space Administration",
                   "abbrev": "NASA",
                   "type": {
@@ -292463,7 +292463,7 @@
                 {
                   "response_mode": "list",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -292483,7 +292483,7 @@
             {
               "response_mode": "normal",
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.3.0/programs/11/",
+              "url": "https://ll.thespacedevs.com/2.3.0/programs/11/?format=api",
               "name": "Commercial Resupply Services",
               "image": {
                 "id": 1878,
@@ -292507,7 +292507,7 @@
                 {
                   "response_mode": "list",
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=api",
                   "name": "National Aeronautics and Space Administration",
                   "abbrev": "NASA",
                   "type": {
@@ -292518,7 +292518,7 @@
                 {
                   "response_mode": "list",
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/?format=api",
                   "name": "Northrop Grumman Space Systems",
                   "abbrev": "NGSS",
                   "type": {
@@ -292529,7 +292529,7 @@
                 {
                   "response_mode": "list",
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/?format=api",
                   "name": "Sierra Nevada Corporation",
                   "abbrev": "SNC",
                   "type": {
@@ -292540,7 +292540,7 @@
                 {
                   "response_mode": "list",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -292611,7 +292611,7 @@
             "launcher": {
               "response_mode": "normal",
               "id": 101,
-              "url": "https://ll.thespacedevs.com/2.3.0/launchers/101/",
+              "url": "https://ll.thespacedevs.com/2.3.0/launchers/101/?format=api",
               "flight_proven": true,
               "serial_number": "B1067",
               "is_placeholder": false,
@@ -292646,7 +292646,7 @@
             "turn_around_time": "P50DT4H46M30S",
             "landing": {
               "id": 1743,
-              "url": "https://ll.thespacedevs.com/2.3.0/landings/1743/",
+              "url": "https://ll.thespacedevs.com/2.3.0/landings/1743/?format=api",
               "attempt": true,
               "success": true,
               "description": "The Falcon 9 first stage B1067 has landed on ASDS ASOG after its 32nd flight.",
@@ -292719,7 +292719,7 @@
             },
             "previous_flight": {
               "id": "ed145de1-b768-43b5-8563-18ebc93b69b5",
-              "url": "https://ll.thespacedevs.com/2.3.0/launches/ed145de1-b768-43b5-8563-18ebc93b69b5/",
+              "url": "https://ll.thespacedevs.com/2.3.0/launches/ed145de1-b768-43b5-8563-18ebc93b69b5/?format=api",
               "name": "Falcon 9 Block 5 | Starlink Group 10-17"
             }
           }
@@ -292747,7 +292747,7 @@
           {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -292924,13 +292924,13 @@
       },
       "pad": {
         "id": 87,
-        "url": "https://ll.thespacedevs.com/2.3.0/pads/87/",
+        "url": "https://ll.thespacedevs.com/2.3.0/pads/87/?format=api",
         "active": true,
         "agencies": [
           {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -293038,7 +293038,7 @@
         "location": {
           "response_mode": "normal",
           "id": 27,
-          "url": "https://ll.thespacedevs.com/2.3.0/locations/27/",
+          "url": "https://ll.thespacedevs.com/2.3.0/locations/27/?format=api",
           "name": "Kennedy Space Center, FL, USA",
           "celestial_body": {
             "response_mode": "normal",
@@ -293115,7 +293115,7 @@
         {
           "response_mode": "normal",
           "id": 25,
-          "url": "https://ll.thespacedevs.com/2.3.0/programs/25/",
+          "url": "https://ll.thespacedevs.com/2.3.0/programs/25/?format=api",
           "name": "Starlink",
           "image": {
             "id": 1890,
@@ -293139,7 +293139,7 @@
             {
               "response_mode": "list",
               "id": 121,
-              "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+              "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
               "name": "SpaceX",
               "abbrev": "SpX",
               "type": {
@@ -293159,7 +293159,7 @@
               "agency": {
                 "response_mode": "list",
                 "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                 "name": "SpaceX",
                 "abbrev": "SpX",
                 "type": {
@@ -293536,7 +293536,7 @@
           "agency": {
             "response_mode": "list",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
