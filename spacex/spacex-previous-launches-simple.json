@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:31:51.214Z",
+  "updated_at": "2026-12-24T23:21:09.008Z",
   "count": 759,
   "launches": [
     {
@@ -516,7 +516,7 @@
     },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
       "name": "Falcon 9 Block 5 | OneWeb 21",
       "slug": "falcon-9-block-5-oneweb-21",
       "launch_pad": {
@@ -616,7 +616,7 @@
     },
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
       "name": "Falcon 9 Block 5 | NROL-132",
       "slug": "falcon-9-block-5-nrol-132",
       "launch_pad": {
@@ -722,7 +722,7 @@
     },
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/",
       "name": "Falcon 9 Block 5 | CHORUS",
       "slug": "falcon-9-block-5-chorus",
       "launch_pad": {
@@ -822,7 +822,7 @@
     },
     {
       "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0d27def-0a88-44c3-a947-1fd5b8503e2c/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b0d27def-0a88-44c3-a947-1fd5b8503e2c/",
       "name": "Falcon 9 Block 5 | USSF-380",
       "slug": "falcon-9-block-5-ussf-380",
       "launch_pad": {
@@ -922,7 +922,7 @@
     },
     {
       "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
       "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
       "slug": "falcon-9-block-5-cygnus-crs-2-ng-25-ss-james-jim-a",
       "launch_pad": {
@@ -1022,7 +1022,7 @@
     },
     {
       "id": "460d9db7-eaf6-4cd9-b095-cff433534c09",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/460d9db7-eaf6-4cd9-b095-cff433534c09/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/460d9db7-eaf6-4cd9-b095-cff433534c09/",
       "name": "Falcon 9 Block 5 | USSF-266",
       "slug": "falcon-9-block-5-ussf-266",
       "launch_pad": {
@@ -1122,7 +1122,7 @@
     },
     {
       "id": "951a341f-236b-42fe-a667-4ab2fcf36eac",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/951a341f-236b-42fe-a667-4ab2fcf36eac/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/951a341f-236b-42fe-a667-4ab2fcf36eac/",
       "name": "Falcon 9 Block 5 | NROL-136",
       "slug": "falcon-9-block-5-nrol-136",
       "launch_pad": {
@@ -1228,7 +1228,7 @@
     },
     {
       "id": "76617033-4dc0-4448-b50c-e5b0d5a18539",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/76617033-4dc0-4448-b50c-e5b0d5a18539/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/76617033-4dc0-4448-b50c-e5b0d5a18539/",
       "name": "Falcon 9 Block 5 | USSF-317",
       "slug": "falcon-9-block-5-ussf-317",
       "launch_pad": {
