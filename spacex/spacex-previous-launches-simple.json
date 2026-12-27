@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:48:58.039Z",
+  "updated_at": "2026-12-27T14:11:45.421Z",
   "count": 760,
   "launches": [
     {
@@ -31637,7 +31637,7 @@
     },
     {
       "id": "a22c6e2c-17ec-4fe4-ad82-d7cec52011bb",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a22c6e2c-17ec-4fe4-ad82-d7cec52011bb/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a22c6e2c-17ec-4fe4-ad82-d7cec52011bb/",
       "name": "Falcon 9 Block 5 | SpainSat NG I",
       "slug": "falcon-9-block-5-spainsat-ng-i",
       "launch_pad": {
@@ -45084,7 +45084,7 @@
     },
     {
       "id": "2323baef-19f9-45fc-bc3d-3d34f7821f82",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2323baef-19f9-45fc-bc3d-3d34f7821f82/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/2323baef-19f9-45fc-bc3d-3d34f7821f82/",
       "name": "Falcon 9 Block 5 | Starlink Group 7-16",
       "slug": "falcon-9-block-5-starlink-group-7-16",
       "launch_pad": {
@@ -47628,7 +47628,7 @@
     },
     {
       "id": "60634a63-633d-42b3-b87e-710e7e0d4282",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/60634a63-633d-42b3-b87e-710e7e0d4282/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/60634a63-633d-42b3-b87e-710e7e0d4282/",
       "name": "Falcon 9 Block 5 | Starlink Group 6-35",
       "slug": "falcon-9-block-5-starlink-group-6-35",
       "launch_pad": {
