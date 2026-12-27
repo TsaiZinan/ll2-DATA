@@ -1,7 +1,113 @@
 {
-  "updated_at": "2026-12-26T20:38:25.551Z",
-  "count": 759,
+  "updated_at": "2026-12-27T00:19:29.222Z",
+  "count": 760,
   "launches": [
+    {
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "slug": "falcon-9-block-5-starlink-group-15-21",
+      "launch_pad": {
+        "id": 16,
+        "name": "Space Launch Complex 4E",
+        "latitude": 34.632,
+        "longitude": -120.611,
+        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
+        "location": {
+          "id": 11,
+          "name": "Vandenberg SFB, CA, USA",
+          "timezone_name": "America/Los_Angeles"
+        },
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA"
+        }
+      },
+      "mission_patches": [
+        {
+          "id": 7,
+          "name": "Space X Starlink Mission Patch",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/space2520x252_mission_patch_20221011205756.png"
+        }
+      ],
+      "first_stage_landing": {
+        "attempt": true,
+        "success": true,
+        "landing_location": {
+          "id": 1,
+          "name": "Of Course I Still Love You",
+          "abbrev": "OCISLY"
+        }
+      },
+      "net": "2026-12-26T22:28:02Z",
+      "status": {
+        "id": 3,
+        "name": "Launch Successful",
+        "abbrev": "Success",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
+      },
+      "rocket": {
+        "id": 9282,
+        "launcher_stage": [
+          {
+            "type": "Core",
+            "reused": true,
+            "launcher_flight_number": 10,
+            "launcher": {
+              "flight_proven": true,
+              "serial_number": "B1095",
+              "is_placeholder": false,
+              "status": {
+                "id": 3,
+                "name": "active"
+              },
+              "image": {
+                "id": 2756,
+                "name": "GPS III SV10 launch",
+                "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/gps_iii_sv10_la_image_20260429163711.jpg",
+                "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/gps_iii_sv10_la_image_thumbnail_20260429163711.jpeg",
+                "single_use": true
+              },
+              "details": "Falcon 9 booster debuting on Starlink Group 12-15.",
+              "successful_landings": 10,
+              "attempted_landings": 10,
+              "flights": 10,
+              "last_launch_date": "2026-12-26T22:28:02Z",
+              "first_launch_date": "2025-05-21T03:19:10Z"
+            },
+            "previous_flight_date": "2026-12-07T15:50:00Z",
+            "landing": {
+              "attempt": true,
+              "success": true,
+              "landing_location": {
+                "name": "Of Course I Still Love You",
+                "active": true,
+                "abbrev": "OCISLY",
+                "description": "The second ASDS barge, Of Course I Still Love You (OCISLY) services launches in the Pacific Ocean and was the site of the first landing of a SpaceX Falcon 9 first stage during CRS-8, the launch of a Dragon spacecraft to the International Space Station.",
+                "image": {
+                  "name": "OCISLY empty",
+                  "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ocisly_empty_image_20240310164323.png",
+                  "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ocisly_empty_image_thumbnail_20240310164323.png"
+                },
+                "successful_landings": 241,
+                "attempted_landings": 249,
+                "failed_landings": 8
+              }
+            }
+          }
+        ]
+      },
+      "mission": {
+        "name": "Starlink Group 15-21",
+        "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+        "orbit": {
+          "name": "Low Earth Orbit",
+          "abbrev": "LEO"
+        }
+      }
+    },
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
@@ -577,10 +683,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster debuting on Starlink Group 12-15.",
-              "successful_landings": 9,
-              "attempted_landings": 9,
-              "flights": 9,
-              "last_launch_date": "2026-12-07T15:50:00Z",
+              "successful_landings": 10,
+              "attempted_landings": 10,
+              "flights": 10,
+              "last_launch_date": "2026-12-26T22:28:02Z",
               "first_launch_date": "2025-05-21T03:19:10Z"
             },
             "previous_flight_date": "2026-11-07T00:48:42Z",
@@ -1595,10 +1701,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster debuting on Starlink Group 12-15.",
-              "successful_landings": 9,
-              "attempted_landings": 9,
-              "flights": 9,
-              "last_launch_date": "2026-12-07T15:50:00Z",
+              "successful_landings": 10,
+              "attempted_landings": 10,
+              "flights": 10,
+              "last_launch_date": "2026-12-26T22:28:02Z",
               "first_launch_date": "2025-05-21T03:19:10Z"
             },
             "previous_flight_date": "2026-04-21T06:53:25Z",
@@ -4326,7 +4432,7 @@
     },
     {
       "id": "f6958a77-37bb-4559-a108-40ba0ff9e34a",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f6958a77-37bb-4559-a108-40ba0ff9e34a/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f6958a77-37bb-4559-a108-40ba0ff9e34a/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-50",
       "slug": "falcon-9-block-5-starlink-group-17-50",
       "launch_pad": {
@@ -4632,7 +4738,7 @@
     },
     {
       "id": "6f94dbe4-1318-4ffb-a53d-351bbdcba733",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/6f94dbe4-1318-4ffb-a53d-351bbdcba733/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/6f94dbe4-1318-4ffb-a53d-351bbdcba733/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-49",
       "slug": "falcon-9-block-5-starlink-group-17-49",
       "launch_pad": {
@@ -4844,7 +4950,7 @@
     },
     {
       "id": "e4316d4c-9eb8-4a18-9b0d-4307c3970ef6",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e4316d4c-9eb8-4a18-9b0d-4307c3970ef6/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e4316d4c-9eb8-4a18-9b0d-4307c3970ef6/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-38",
       "slug": "falcon-9-block-5-starlink-group-17-38",
       "launch_pad": {
@@ -4950,7 +5056,7 @@
     },
     {
       "id": "56a85c82-ea71-449b-828c-b583f6f4a18b",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/56a85c82-ea71-449b-828c-b583f6f4a18b/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/56a85c82-ea71-449b-828c-b583f6f4a18b/",
       "name": "Falcon 9 Block 5 | BlueBird 11-13 (Block 2 #6-8)",
       "slug": "falcon-9-block-5-bluebird-11-13-block-2-6-8",
       "launch_pad": {
@@ -5050,7 +5156,7 @@
     },
     {
       "id": "0448d030-5175-4c1f-bd0b-4f3f87072921",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0448d030-5175-4c1f-bd0b-4f3f87072921/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0448d030-5175-4c1f-bd0b-4f3f87072921/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-53",
       "slug": "falcon-9-block-5-starlink-group-17-53",
       "launch_pad": {
@@ -5156,7 +5262,7 @@
     },
     {
       "id": "e7e55b53-6f69-4c22-9fc5-df00df653a3f",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e7e55b53-6f69-4c22-9fc5-df00df653a3f/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e7e55b53-6f69-4c22-9fc5-df00df653a3f/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-52",
       "slug": "falcon-9-block-5-starlink-group-17-52",
       "launch_pad": {
@@ -5262,7 +5368,7 @@
     },
     {
       "id": "24675e3d-2458-48a3-8c70-5196e44d4dc3",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/24675e3d-2458-48a3-8c70-5196e44d4dc3/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/24675e3d-2458-48a3-8c70-5196e44d4dc3/",
       "name": "Falcon 9 Block 5 | NROL-95",
       "slug": "falcon-9-block-5-nrol-95",
       "launch_pad": {
@@ -5373,7 +5479,7 @@
     },
     {
       "id": "5b2f05d7-9052-49fb-9bd7-2a05d4910576",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5b2f05d7-9052-49fb-9bd7-2a05d4910576/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5b2f05d7-9052-49fb-9bd7-2a05d4910576/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-51",
       "slug": "falcon-9-block-5-starlink-group-17-51",
       "launch_pad": {
@@ -5585,7 +5691,7 @@
     },
     {
       "id": "0f6780cf-edae-4d7c-99d6-ce7de784d140",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0f6780cf-edae-4d7c-99d6-ce7de784d140/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0f6780cf-edae-4d7c-99d6-ce7de784d140/",
       "name": "Falcon 9 Block 5 | MRV-1",
       "slug": "falcon-9-block-5-mrv-1",
       "launch_pad": {
@@ -5691,7 +5797,7 @@
     },
     {
       "id": "e1079d3a-c0a6-4b42-bc1d-92e48a5a78fc",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e1079d3a-c0a6-4b42-bc1d-92e48a5a78fc/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e1079d3a-c0a6-4b42-bc1d-92e48a5a78fc/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-39",
       "slug": "falcon-9-block-5-starlink-group-17-39",
       "launch_pad": {
@@ -5797,7 +5903,7 @@
     },
     {
       "id": "d9adedc4-8fa1-4a36-84f9-43b8893a6865",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d9adedc4-8fa1-4a36-84f9-43b8893a6865/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d9adedc4-8fa1-4a36-84f9-43b8893a6865/",
       "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer E",
       "slug": "falcon-9-block-5-sda-tranche-1-transport-layer-e",
       "launch_pad": {
@@ -5903,7 +6009,7 @@
     },
     {
       "id": "9999a3a3-b15d-4ee3-b70f-acf00d10d912",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9999a3a3-b15d-4ee3-b70f-acf00d10d912/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9999a3a3-b15d-4ee3-b70f-acf00d10d912/",
       "name": "Falcon 9 Block 5 | Starlink Group 10-45",
       "slug": "falcon-9-block-5-starlink-group-10-45",
       "launch_pad": {
@@ -6009,7 +6115,7 @@
     },
     {
       "id": "e09f254f-18bc-4985-963e-6075fa3d7a1c",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e09f254f-18bc-4985-963e-6075fa3d7a1c/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e09f254f-18bc-4985-963e-6075fa3d7a1c/",
       "name": "Falcon 9 Block 5 | Starlink Group 15-14",
       "slug": "falcon-9-block-5-starlink-group-15-14",
       "launch_pad": {
@@ -6115,7 +6221,7 @@
     },
     {
       "id": "135fb199-a39e-48cc-ba27-0aecd96ba9f8",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/135fb199-a39e-48cc-ba27-0aecd96ba9f8/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/135fb199-a39e-48cc-ba27-0aecd96ba9f8/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-48",
       "slug": "falcon-9-block-5-starlink-group-17-48",
       "launch_pad": {
@@ -6221,7 +6327,7 @@
     },
     {
       "id": "62d4cd48-ed28-418b-b58c-526781a50a39",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/62d4cd48-ed28-418b-b58c-526781a50a39/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/62d4cd48-ed28-418b-b58c-526781a50a39/",
       "name": "Falcon 9 Block 5 | Starlink Group 10-42",
       "slug": "falcon-9-block-5-starlink-group-10-42",
       "launch_pad": {
@@ -6327,7 +6433,7 @@
     },
     {
       "id": "a6db1e67-5860-47c9-a674-adc0f35b62e0",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a6db1e67-5860-47c9-a674-adc0f35b62e0/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a6db1e67-5860-47c9-a674-adc0f35b62e0/",
       "name": "Falcon 9 Block 5 | Transporter 17 (Dedicated SSO Rideshare)",
       "slug": "falcon-9-block-5-transporter-17-dedicated-sso-ride",
       "launch_pad": {
@@ -6539,7 +6645,7 @@
     },
     {
       "id": "491122a3-3eff-42db-aff3-424b3431fc0b",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/491122a3-3eff-42db-aff3-424b3431fc0b/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/491122a3-3eff-42db-aff3-424b3431fc0b/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-46",
       "slug": "falcon-9-block-5-starlink-group-17-46",
       "launch_pad": {
@@ -6645,7 +6751,7 @@
     },
     {
       "id": "ce3db8f7-ba9b-4a2a-953c-c6c6ee926541",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ce3db8f7-ba9b-4a2a-953c-c6c6ee926541/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ce3db8f7-ba9b-4a2a-953c-c6c6ee926541/",
       "name": "Falcon 9 Block 5 | Sirius SXM-11",
       "slug": "falcon-9-block-5-sirius-sxm-11",
       "launch_pad": {
@@ -6745,7 +6851,7 @@
     },
     {
       "id": "0740c699-9877-4331-8aef-4e29ea6281c0",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0740c699-9877-4331-8aef-4e29ea6281c0/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0740c699-9877-4331-8aef-4e29ea6281c0/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-40",
       "slug": "falcon-9-block-5-starlink-group-17-40",
       "launch_pad": {
@@ -6851,7 +6957,7 @@
     },
     {
       "id": "a4fb0d1a-2655-4552-b950-f2f6340ef85a",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a4fb0d1a-2655-4552-b950-f2f6340ef85a/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a4fb0d1a-2655-4552-b950-f2f6340ef85a/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-45",
       "slug": "falcon-9-block-5-starlink-group-17-45",
       "launch_pad": {
@@ -7057,7 +7163,7 @@
     },
     {
       "id": "de5fbae3-66b9-4bbf-8938-4d55f3318c07",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/de5fbae3-66b9-4bbf-8938-4d55f3318c07/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/de5fbae3-66b9-4bbf-8938-4d55f3318c07/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-28",
       "slug": "falcon-9-block-5-starlink-group-17-28",
       "launch_pad": {
@@ -7163,7 +7269,7 @@
     },
     {
       "id": "5d4099bf-a0be-4f54-b236-b6ab3aed4146",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5d4099bf-a0be-4f54-b236-b6ab3aed4146/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5d4099bf-a0be-4f54-b236-b6ab3aed4146/",
       "name": "Falcon 9 Block 5 | NROL-179",
       "slug": "falcon-9-block-5-nrol-179",
       "launch_pad": {
@@ -7269,7 +7375,7 @@
     },
     {
       "id": "c3f48f48-0e0a-4bca-917e-de494cfca35b",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c3f48f48-0e0a-4bca-917e-de494cfca35b/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c3f48f48-0e0a-4bca-917e-de494cfca35b/",
       "name": "Falcon 9 Block 5 | BlueBird 8-10 (Block 2 #3-5)",
       "slug": "falcon-9-block-5-bluebird-8-10-block-2-3-5",
       "launch_pad": {
@@ -7369,7 +7475,7 @@
     },
     {
       "id": "bad5ea8c-8b17-4cb3-a063-d427fb092275",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/bad5ea8c-8b17-4cb3-a063-d427fb092275/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/bad5ea8c-8b17-4cb3-a063-d427fb092275/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-54",
       "slug": "falcon-9-block-5-starlink-group-17-54",
       "launch_pad": {
@@ -7475,7 +7581,7 @@
     },
     {
       "id": "229267d8-74ca-4d0b-8711-b2efe621fc6b",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/229267d8-74ca-4d0b-8711-b2efe621fc6b/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/229267d8-74ca-4d0b-8711-b2efe621fc6b/",
       "name": "Falcon 9 Block 5 | Starlink Group 10-54",
       "slug": "falcon-9-block-5-starlink-group-10-54",
       "launch_pad": {
@@ -7581,7 +7687,7 @@
     },
     {
       "id": "c7b7e18f-1b42-467e-a8ed-181fb58080e8",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c7b7e18f-1b42-467e-a8ed-181fb58080e8/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c7b7e18f-1b42-467e-a8ed-181fb58080e8/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-44",
       "slug": "falcon-9-block-5-starlink-group-17-44",
       "launch_pad": {
@@ -7687,7 +7793,7 @@
     },
     {
       "id": "114577dc-7617-461c-aaeb-9bd0f64b5a4b",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/114577dc-7617-461c-aaeb-9bd0f64b5a4b/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/114577dc-7617-461c-aaeb-9bd0f64b5a4b/",
       "name": "Falcon 9 Block 5 | Starlink Group 10-35",
       "slug": "falcon-9-block-5-starlink-group-10-35",
       "launch_pad": {
@@ -7793,7 +7899,7 @@
     },
     {
       "id": "af8d71dd-f439-47b3-91ed-57f959a581e0",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/af8d71dd-f439-47b3-91ed-57f959a581e0/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/af8d71dd-f439-47b3-91ed-57f959a581e0/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-43",
       "slug": "falcon-9-block-5-starlink-group-17-43",
       "launch_pad": {
@@ -8005,7 +8111,7 @@
     },
     {
       "id": "4936311a-af7c-4b05-8d7b-3eea59fc0f11",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/4936311a-af7c-4b05-8d7b-3eea59fc0f11/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/4936311a-af7c-4b05-8d7b-3eea59fc0f11/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-47",
       "slug": "falcon-9-block-5-starlink-group-17-47",
       "launch_pad": {
@@ -8111,7 +8217,7 @@
     },
     {
       "id": "a7341350-789e-4f61-99a4-a61ebc40c05b",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7341350-789e-4f61-99a4-a61ebc40c05b/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7341350-789e-4f61-99a4-a61ebc40c05b/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-41",
       "slug": "falcon-9-block-5-starlink-group-17-41",
       "launch_pad": {
@@ -8217,7 +8323,7 @@
     },
     {
       "id": "384fb817-2a18-46ec-b294-613c08ecea52",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/384fb817-2a18-46ec-b294-613c08ecea52/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/384fb817-2a18-46ec-b294-613c08ecea52/",
       "name": "Falcon 9 Block 5 | Starlink Group 10-53",
       "slug": "falcon-9-block-5-starlink-group-10-53",
       "launch_pad": {
@@ -8323,7 +8429,7 @@
     },
     {
       "id": "75a35be5-b3bd-4591-b978-9a876da9fa96",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/75a35be5-b3bd-4591-b978-9a876da9fa96/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/75a35be5-b3bd-4591-b978-9a876da9fa96/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-37",
       "slug": "falcon-9-block-5-starlink-group-17-37",
       "launch_pad": {
@@ -8641,7 +8747,7 @@
     },
     {
       "id": "ef65c43b-faf9-4adb-9155-289eaabdd097",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ef65c43b-faf9-4adb-9155-289eaabdd097/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ef65c43b-faf9-4adb-9155-289eaabdd097/",
       "name": "Falcon 9 Block 5 | Starlink Group 10-31",
       "slug": "falcon-9-block-5-starlink-group-10-31",
       "launch_pad": {
@@ -8747,7 +8853,7 @@
     },
     {
       "id": "7ba18bcb-c711-4329-9fc1-7ac017fadfff",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7ba18bcb-c711-4329-9fc1-7ac017fadfff/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7ba18bcb-c711-4329-9fc1-7ac017fadfff/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-42",
       "slug": "falcon-9-block-5-starlink-group-17-42",
       "launch_pad": {
@@ -8959,7 +9065,7 @@
     },
     {
       "id": "24f0b5b1-f573-4cc9-8898-1eb7fd5cc0f2",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/24f0b5b1-f573-4cc9-8898-1eb7fd5cc0f2/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/24f0b5b1-f573-4cc9-8898-1eb7fd5cc0f2/",
       "name": "Falcon 9 Block 5 | NROL-172",
       "slug": "falcon-9-block-5-nrol-172",
       "launch_pad": {
@@ -9065,7 +9171,7 @@
     },
     {
       "id": "dd82ccd7-9ab2-410a-ac41-306218015c05",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/dd82ccd7-9ab2-410a-ac41-306218015c05/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/dd82ccd7-9ab2-410a-ac41-306218015c05/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-29",
       "slug": "falcon-9-block-5-starlink-group-17-29",
       "launch_pad": {
@@ -9171,7 +9277,7 @@
     },
     {
       "id": "05530ccb-7184-41e7-b2e5-c090b61e0e3a",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/05530ccb-7184-41e7-b2e5-c090b61e0e3a/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/05530ccb-7184-41e7-b2e5-c090b61e0e3a/",
       "name": "Falcon 9 Block 5 | CAS500-2 & Others",
       "slug": "falcon-9-block-5-cas500-2-others",
       "launch_pad": {
@@ -9277,7 +9383,7 @@
     },
     {
       "id": "b3877a27-7332-47cb-ac46-12a32143081b",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b3877a27-7332-47cb-ac46-12a32143081b/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b3877a27-7332-47cb-ac46-12a32143081b/",
       "name": "Falcon 9 Block 5 | Starlink Group 10-38",
       "slug": "falcon-9-block-5-starlink-group-10-38",
       "launch_pad": {
@@ -9383,7 +9489,7 @@
     },
     {
       "id": "6bfe08b4-a35d-4297-8de7-dec0eb678eb6",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/6bfe08b4-a35d-4297-8de7-dec0eb678eb6/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/6bfe08b4-a35d-4297-8de7-dec0eb678eb6/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-36",
       "slug": "falcon-9-block-5-starlink-group-17-36",
       "launch_pad": {
@@ -9489,7 +9595,7 @@
     },
     {
       "id": "4cc237b2-c61a-491e-9532-466cce81f524",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/4cc237b2-c61a-491e-9532-466cce81f524/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/4cc237b2-c61a-491e-9532-466cce81f524/",
       "name": "Falcon Heavy | ViaSat-3 F3 (ViaSat-3 Asia-Pacific)",
       "slug": "falcon-heavy-viasat-3-f3-viasat-3-asia-pacific",
       "launch_pad": {
@@ -9687,7 +9793,7 @@
     },
     {
       "id": "d3a6d59f-c38d-4fcd-9f5d-b091aa14afa9",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d3a6d59f-c38d-4fcd-9f5d-b091aa14afa9/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d3a6d59f-c38d-4fcd-9f5d-b091aa14afa9/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-16",
       "slug": "falcon-9-block-5-starlink-group-17-16",
       "launch_pad": {
@@ -9793,7 +9899,7 @@
     },
     {
       "id": "20418dc6-1870-4018-adda-1e6156717f02",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/20418dc6-1870-4018-adda-1e6156717f02/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/20418dc6-1870-4018-adda-1e6156717f02/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-14",
       "slug": "falcon-9-block-5-starlink-group-17-14",
       "launch_pad": {
@@ -9899,7 +10005,7 @@
     },
     {
       "id": "2c5686ec-b0fd-4987-935d-587e3c85fa2d",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2c5686ec-b0fd-4987-935d-587e3c85fa2d/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/2c5686ec-b0fd-4987-935d-587e3c85fa2d/",
       "name": "Falcon 9 Block 5 | GPS III SV10",
       "slug": "falcon-9-block-5-gps-iii-sv10",
       "launch_pad": {
@@ -9966,10 +10072,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster debuting on Starlink Group 12-15.",
-              "successful_landings": 9,
-              "attempted_landings": 9,
-              "flights": 9,
-              "last_launch_date": "2026-12-07T15:50:00Z",
+              "successful_landings": 10,
+              "attempted_landings": 10,
+              "flights": 10,
+              "last_launch_date": "2026-12-26T22:28:02Z",
               "first_launch_date": "2025-05-21T03:19:10Z"
             },
             "previous_flight_date": "2026-03-14T12:37:10Z",
@@ -10005,7 +10111,7 @@
     },
     {
       "id": "0727a92f-0a9c-4e01-9bf4-1dc698e17e6b",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0727a92f-0a9c-4e01-9bf4-1dc698e17e6b/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0727a92f-0a9c-4e01-9bf4-1dc698e17e6b/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-22",
       "slug": "falcon-9-block-5-starlink-group-17-22",
       "launch_pad": {
@@ -10111,7 +10217,7 @@
     },
     {
       "id": "7cb38bf5-6e8b-4325-be4e-3d226be5eada",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7cb38bf5-6e8b-4325-be4e-3d226be5eada/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7cb38bf5-6e8b-4325-be4e-3d226be5eada/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-27",
       "slug": "falcon-9-block-5-starlink-group-17-27",
       "launch_pad": {
@@ -10217,7 +10323,7 @@
     },
     {
       "id": "5352577c-d94a-4e68-a0c8-b0b684621a4f",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5352577c-d94a-4e68-a0c8-b0b684621a4f/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5352577c-d94a-4e68-a0c8-b0b684621a4f/",
       "name": "Falcon 9 Block 5 | Starlink Group 10-24",
       "slug": "falcon-9-block-5-starlink-group-10-24",
       "launch_pad": {
@@ -10429,7 +10535,7 @@
     },
     {
       "id": "f6c9396f-5f02-49e6-a847-83e4c774e0e9",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f6c9396f-5f02-49e6-a847-83e4c774e0e9/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f6c9396f-5f02-49e6-a847-83e4c774e0e9/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-21",
       "slug": "falcon-9-block-5-starlink-group-17-21",
       "launch_pad": {
@@ -10535,7 +10641,7 @@
     },
     {
       "id": "becc7e9c-72cc-4eb5-a638-1af4491a5729",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/becc7e9c-72cc-4eb5-a638-1af4491a5729/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/becc7e9c-72cc-4eb5-a638-1af4491a5729/",
       "name": "Falcon 9 Block 5 | Starlink Group 17-35",
       "slug": "falcon-9-block-5-starlink-group-17-35",
       "launch_pad": {
@@ -10641,7 +10747,7 @@
     },
     {
       "id": "63aa7636-d2b7-457f-a3e6-27e564e42941",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/63aa7636-d2b7-457f-a3e6-27e564e42941/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/63aa7636-d2b7-457f-a3e6-27e564e42941/",
       "name": "Falcon 9 Block 5 | Starlink Group 10-58",
       "slug": "falcon-9-block-5-starlink-group-10-58",
       "launch_pad": {
@@ -11662,10 +11768,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster debuting on Starlink Group 12-15.",
-              "successful_landings": 9,
-              "attempted_landings": 9,
-              "flights": 9,
-              "last_launch_date": "2026-12-07T15:50:00Z",
+              "successful_landings": 10,
+              "attempted_landings": 10,
+              "flights": 10,
+              "last_launch_date": "2026-12-26T22:28:02Z",
               "first_launch_date": "2025-05-21T03:19:10Z"
             },
             "previous_flight_date": "2026-01-30T07:22:00Z",
@@ -13681,10 +13787,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster debuting on Starlink Group 12-15.",
-              "successful_landings": 9,
-              "attempted_landings": 9,
-              "flights": 9,
-              "last_launch_date": "2026-12-07T15:50:00Z",
+              "successful_landings": 10,
+              "attempted_landings": 10,
+              "flights": 10,
+              "last_launch_date": "2026-12-26T22:28:02Z",
               "first_launch_date": "2025-05-21T03:19:10Z"
             },
             "previous_flight_date": "2025-12-01T07:44:10Z",
@@ -16330,10 +16436,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster debuting on Starlink Group 12-15.",
-              "successful_landings": 9,
-              "attempted_landings": 9,
-              "flights": 9,
-              "last_launch_date": "2026-12-07T15:50:00Z",
+              "successful_landings": 10,
+              "attempted_landings": 10,
+              "flights": 10,
+              "last_launch_date": "2026-12-26T22:28:02Z",
               "first_launch_date": "2025-05-21T03:19:10Z"
             },
             "previous_flight_date": "2025-10-16T09:27:10Z",
@@ -18768,10 +18874,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster debuting on Starlink Group 12-15.",
-              "successful_landings": 9,
-              "attempted_landings": 9,
-              "flights": 9,
-              "last_launch_date": "2026-12-07T15:50:00Z",
+              "successful_landings": 10,
+              "attempted_landings": 10,
+              "flights": 10,
+              "last_launch_date": "2026-12-26T22:28:02Z",
               "first_launch_date": "2025-05-21T03:19:10Z"
             },
             "previous_flight_date": "2025-08-27T11:10:40Z",
@@ -21523,10 +21629,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster debuting on Starlink Group 12-15.",
-              "successful_landings": 9,
-              "attempted_landings": 9,
-              "flights": 9,
-              "last_launch_date": "2026-12-07T15:50:00Z",
+              "successful_landings": 10,
+              "attempted_landings": 10,
+              "flights": 10,
+              "last_launch_date": "2026-12-26T22:28:02Z",
               "first_launch_date": "2025-05-21T03:19:10Z"
             },
             "previous_flight_date": "2025-05-21T03:19:10Z",
@@ -26510,10 +26616,10 @@
                 "single_use": true
               },
               "details": "Falcon 9 booster debuting on Starlink Group 12-15.",
-              "successful_landings": 9,
-              "attempted_landings": 9,
-              "flights": 9,
-              "last_launch_date": "2026-12-07T15:50:00Z",
+              "successful_landings": 10,
+              "attempted_landings": 10,
+              "flights": 10,
+              "last_launch_date": "2026-12-26T22:28:02Z",
               "first_launch_date": "2025-05-21T03:19:10Z"
             },
             "previous_flight_date": null,
@@ -50992,7 +51098,7 @@
     },
     {
       "id": "1c75cf8f-7097-46cc-9fe3-28c4886df4a6",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/1c75cf8f-7097-46cc-9fe3-28c4886df4a6/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/1c75cf8f-7097-46cc-9fe3-28c4886df4a6/?format=api",
       "name": "Falcon 9 Block 5 | Starlink Group 6-19",
       "slug": "falcon-9-block-5-starlink-group-6-19",
       "launch_pad": {
