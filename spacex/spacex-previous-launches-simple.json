@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:13:57.215Z",
+  "updated_at": "2026-12-30T12:31:12.088Z",
   "count": 760,
   "launches": [
     {
@@ -13291,7 +13291,7 @@
     },
     {
       "id": "862b54e3-7bf8-48e5-8cd1-d77257d5fde9",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/862b54e3-7bf8-48e5-8cd1-d77257d5fde9/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/862b54e3-7bf8-48e5-8cd1-d77257d5fde9/?format=json",
       "name": "Falcon 9 Block 5 | Crew-12",
       "slug": "falcon-9-block-5-crew-12",
       "launch_pad": {
@@ -67315,7 +67315,7 @@
     },
     {
       "id": "73ae8553-cc90-46e9-9a01-70a712493856",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/73ae8553-cc90-46e9-9a01-70a712493856/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/73ae8553-cc90-46e9-9a01-70a712493856/?format=json",
       "name": "Starship SN15 | 10 km Flight",
       "slug": "starship-sn15-10-km-flight",
       "launch_pad": {
@@ -70812,7 +70812,7 @@
     },
     {
       "id": "20e3fd08-b603-4b05-9c61-a4d4c7cf9e82",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/20e3fd08-b603-4b05-9c61-a4d4c7cf9e82/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/20e3fd08-b603-4b05-9c61-a4d4c7cf9e82/?format=json",
       "name": "Starship SN5 | 150m Hop",
       "slug": "starship-sn5-150m-hop",
       "launch_pad": {
