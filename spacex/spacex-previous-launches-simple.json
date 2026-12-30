@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T21:42:44.805Z",
+  "updated_at": "2026-12-30T03:13:57.215Z",
   "count": 760,
   "launches": [
     {
@@ -15728,7 +15728,7 @@
     },
     {
       "id": "c203e807-0955-4e32-abfe-d5c71cdf5c31",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c203e807-0955-4e32-abfe-d5c71cdf5c31/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c203e807-0955-4e32-abfe-d5c71cdf5c31/",
       "name": "Falcon 9 Block 5 | NROL-77",
       "slug": "falcon-9-block-5-nrol-77",
       "launch_pad": {
@@ -33227,7 +33227,7 @@
     },
     {
       "id": "33bf462e-796f-441c-bc36-206ba52bb90e",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/33bf462e-796f-441c-bc36-206ba52bb90e/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/33bf462e-796f-441c-bc36-206ba52bb90e/",
       "name": "Falcon 9 Block 5 | Astranis: From One to Many (4x Astranis MicroGEO)",
       "slug": "falcon-9-block-5-astranis-from-one-to-many-4x-astr",
       "launch_pad": {
@@ -33333,7 +33333,7 @@
     },
     {
       "id": "eea43b3f-eddc-437a-ada5-8e23286f1eef",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/eea43b3f-eddc-437a-ada5-8e23286f1eef/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/eea43b3f-eddc-437a-ada5-8e23286f1eef/",
       "name": "Falcon 9 Block 5 | Starlink Group 11-3",
       "slug": "falcon-9-block-5-starlink-group-11-3",
       "launch_pad": {
@@ -47946,7 +47946,7 @@
     },
     {
       "id": "d92ecdac-af22-411c-8fc8-1d4b2578cfff",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d92ecdac-af22-411c-8fc8-1d4b2578cfff/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d92ecdac-af22-411c-8fc8-1d4b2578cfff/",
       "name": "Falcon 9 Block 5 | Starlink Group 6-36",
       "slug": "falcon-9-block-5-starlink-group-6-36",
       "launch_pad": {
@@ -57546,7 +57546,7 @@
     },
     {
       "id": "ae6b4088-983b-413d-baca-11c5650167d1",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ae6b4088-983b-413d-baca-11c5650167d1/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ae6b4088-983b-413d-baca-11c5650167d1/",
       "name": "Falcon 9 Block 5 | Starlink Group 2-5",
       "slug": "falcon-9-block-5-starlink-group-2-5",
       "launch_pad": {
