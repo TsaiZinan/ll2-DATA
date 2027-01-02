@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:26:19.870Z",
+  "updated_at": "2027-01-02T07:27:53.939Z",
   "count": 760,
   "launches": [
     {
@@ -699192,7 +699192,7 @@
     },
     {
       "id": "525ed290-dd97-4187-9118-d71f0b8285be",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/525ed290-dd97-4187-9118-d71f0b8285be/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/525ed290-dd97-4187-9118-d71f0b8285be/?format=api",
       "name": "Falcon 9 Block 5 | OneWeb 20",
       "response_mode": "detailed",
       "slug": "falcon-9-block-5-oneweb-20",
@@ -699236,7 +699236,7 @@
       "launch_service_provider": {
         "response_mode": "normal",
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+        "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
         "name": "SpaceX",
         "abbrev": "SpX",
         "type": {
@@ -699412,7 +699412,7 @@
         "configuration": {
           "response_mode": "detailed",
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/",
+          "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/?format=api",
           "name": "Falcon 9",
           "families": [
             {
@@ -699423,7 +699423,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -699617,7 +699617,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -699797,7 +699797,7 @@
                   {
                     "response_mode": "normal",
                     "id": 121,
-                    "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                    "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                     "name": "SpaceX",
                     "abbrev": "SpX",
                     "type": {
@@ -699891,7 +699891,7 @@
           "manufacturer": {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -700066,7 +700066,7 @@
             {
               "response_mode": "normal",
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.3.0/programs/5/",
+              "url": "https://ll.thespacedevs.com/2.3.0/programs/5/?format=api",
               "name": "Commercial Crew Program",
               "image": {
                 "id": 1869,
@@ -700090,7 +700090,7 @@
                 {
                   "response_mode": "list",
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/?format=api",
                   "name": "Boeing",
                   "abbrev": "BA",
                   "type": {
@@ -700101,7 +700101,7 @@
                 {
                   "response_mode": "list",
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=api",
                   "name": "National Aeronautics and Space Administration",
                   "abbrev": "NASA",
                   "type": {
@@ -700112,7 +700112,7 @@
                 {
                   "response_mode": "list",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -700132,7 +700132,7 @@
             {
               "response_mode": "normal",
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.3.0/programs/11/",
+              "url": "https://ll.thespacedevs.com/2.3.0/programs/11/?format=api",
               "name": "Commercial Resupply Services",
               "image": {
                 "id": 1878,
@@ -700156,7 +700156,7 @@
                 {
                   "response_mode": "list",
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=api",
                   "name": "National Aeronautics and Space Administration",
                   "abbrev": "NASA",
                   "type": {
@@ -700167,7 +700167,7 @@
                 {
                   "response_mode": "list",
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/?format=api",
                   "name": "Northrop Grumman Space Systems",
                   "abbrev": "NGSS",
                   "type": {
@@ -700178,7 +700178,7 @@
                 {
                   "response_mode": "list",
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/?format=api",
                   "name": "Sierra Nevada Corporation",
                   "abbrev": "SNC",
                   "type": {
@@ -700189,7 +700189,7 @@
                 {
                   "response_mode": "list",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -700260,7 +700260,7 @@
             "launcher": {
               "response_mode": "normal",
               "id": 125,
-              "url": "https://ll.thespacedevs.com/2.3.0/launchers/125/",
+              "url": "https://ll.thespacedevs.com/2.3.0/launchers/125/?format=api",
               "flight_proven": true,
               "serial_number": "B1082",
               "is_placeholder": false,
@@ -700295,7 +700295,7 @@
             "turn_around_time": "P76DT21H49M",
             "landing": {
               "id": 1455,
-              "url": "https://ll.thespacedevs.com/2.3.0/landings/1455/",
+              "url": "https://ll.thespacedevs.com/2.3.0/landings/1455/?format=api",
               "attempt": true,
               "success": true,
               "description": "The Falcon 9 booster B1082 has returned to the launch site at LZ-4 after its 7th flight.",
@@ -700309,7 +700309,7 @@
                 "location": {
                   "response_mode": "normal",
                   "id": 11,
-                  "url": "https://ll.thespacedevs.com/2.3.0/locations/11/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/locations/11/?format=api",
                   "name": "Vandenberg SFB, CA, USA",
                   "active": true,
                   "country": {
@@ -700404,7 +700404,7 @@
             },
             "previous_flight": {
               "id": "86139b24-aed8-47b0-a385-5ed28cca6409",
-              "url": "https://ll.thespacedevs.com/2.3.0/launches/86139b24-aed8-47b0-a385-5ed28cca6409/",
+              "url": "https://ll.thespacedevs.com/2.3.0/launches/86139b24-aed8-47b0-a385-5ed28cca6409/?format=api",
               "name": "Falcon 9 Block 5 | Starlink Group 11-1"
             }
           }
@@ -700432,7 +700432,7 @@
           {
             "response_mode": "normal",
             "id": 1081,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/1081/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/1081/?format=api",
             "name": "Eutelsat OneWeb",
             "abbrev": "OneWeb",
             "type": {
@@ -700512,7 +700512,7 @@
       },
       "pad": {
         "id": 16,
-        "url": "https://ll.thespacedevs.com/2.3.0/pads/16/",
+        "url": "https://ll.thespacedevs.com/2.3.0/pads/16/?format=api",
         "active": true,
         "agencies": [],
         "name": "Space Launch Complex 4E",
@@ -700552,7 +700552,7 @@
         "location": {
           "response_mode": "normal",
           "id": 11,
-          "url": "https://ll.thespacedevs.com/2.3.0/locations/11/",
+          "url": "https://ll.thespacedevs.com/2.3.0/locations/11/?format=api",
           "name": "Vandenberg SFB, CA, USA",
           "celestial_body": {
             "response_mode": "normal",
@@ -700629,7 +700629,7 @@
         {
           "response_mode": "normal",
           "id": 26,
-          "url": "https://ll.thespacedevs.com/2.3.0/programs/26/",
+          "url": "https://ll.thespacedevs.com/2.3.0/programs/26/?format=api",
           "name": "OneWeb",
           "image": {
             "id": 1867,
@@ -700653,7 +700653,7 @@
             {
               "response_mode": "list",
               "id": 1081,
-              "url": "https://ll.thespacedevs.com/2.3.0/agencies/1081/",
+              "url": "https://ll.thespacedevs.com/2.3.0/agencies/1081/?format=api",
               "name": "Eutelsat OneWeb",
               "abbrev": "OneWeb",
               "type": {
@@ -701191,7 +701191,7 @@
           "agency": {
             "response_mode": "list",
             "id": 1081,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/1081/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/1081/?format=api",
             "name": "Eutelsat OneWeb",
             "abbrev": "OneWeb",
             "type": {
@@ -761312,7 +761312,7 @@
     },
     {
       "id": "a059955d-baf8-436d-9a2f-e4746be5a636",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a059955d-baf8-436d-9a2f-e4746be5a636/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a059955d-baf8-436d-9a2f-e4746be5a636/?format=json",
       "name": "Falcon 9 Block 5 | Starlink Group 10-4",
       "response_mode": "detailed",
       "slug": "falcon-9-block-5-starlink-group-10-4",
@@ -761356,7 +761356,7 @@
       "launch_service_provider": {
         "response_mode": "normal",
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+        "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
         "name": "SpaceX",
         "abbrev": "SpX",
         "type": {
@@ -761532,7 +761532,7 @@
         "configuration": {
           "response_mode": "detailed",
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/",
+          "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/164/?format=json",
           "name": "Falcon 9",
           "families": [
             {
@@ -761543,7 +761543,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -761737,7 +761737,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -761917,7 +761917,7 @@
                   {
                     "response_mode": "normal",
                     "id": 121,
-                    "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                    "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
                     "name": "SpaceX",
                     "abbrev": "SpX",
                     "type": {
@@ -762011,7 +762011,7 @@
           "manufacturer": {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -762186,7 +762186,7 @@
             {
               "response_mode": "normal",
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.3.0/programs/5/",
+              "url": "https://ll.thespacedevs.com/2.3.0/programs/5/?format=json",
               "name": "Commercial Crew Program",
               "image": {
                 "id": 1869,
@@ -762210,7 +762210,7 @@
                 {
                   "response_mode": "list",
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/80/?format=json",
                   "name": "Boeing",
                   "abbrev": "BA",
                   "type": {
@@ -762221,7 +762221,7 @@
                 {
                   "response_mode": "list",
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=json",
                   "name": "National Aeronautics and Space Administration",
                   "abbrev": "NASA",
                   "type": {
@@ -762232,7 +762232,7 @@
                 {
                   "response_mode": "list",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -762252,7 +762252,7 @@
             {
               "response_mode": "normal",
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.3.0/programs/11/",
+              "url": "https://ll.thespacedevs.com/2.3.0/programs/11/?format=json",
               "name": "Commercial Resupply Services",
               "image": {
                 "id": 1878,
@@ -762276,7 +762276,7 @@
                 {
                   "response_mode": "list",
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/44/?format=json",
                   "name": "National Aeronautics and Space Administration",
                   "abbrev": "NASA",
                   "type": {
@@ -762287,7 +762287,7 @@
                 {
                   "response_mode": "list",
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/257/?format=json",
                   "name": "Northrop Grumman Space Systems",
                   "abbrev": "NGSS",
                   "type": {
@@ -762298,7 +762298,7 @@
                 {
                   "response_mode": "list",
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/1020/?format=json",
                   "name": "Sierra Nevada Corporation",
                   "abbrev": "SNC",
                   "type": {
@@ -762309,7 +762309,7 @@
                 {
                   "response_mode": "list",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -762380,7 +762380,7 @@
             "launcher": {
               "response_mode": "normal",
               "id": 116,
-              "url": "https://ll.thespacedevs.com/2.3.0/launchers/116/",
+              "url": "https://ll.thespacedevs.com/2.3.0/launchers/116/?format=json",
               "flight_proven": true,
               "serial_number": "B1077",
               "is_placeholder": false,
@@ -762415,7 +762415,7 @@
             "turn_around_time": "P65DT2H24M",
             "landing": {
               "id": 1317,
-              "url": "https://ll.thespacedevs.com/2.3.0/landings/1317/",
+              "url": "https://ll.thespacedevs.com/2.3.0/landings/1317/?format=json",
               "attempt": true,
               "success": true,
               "description": "The Falcon 9 first stage B1077 has landed on ASDS ASOG after its 14th flight.",
@@ -762488,7 +762488,7 @@
             },
             "previous_flight": {
               "id": "d51da9b0-7251-4345-9708-934ba4c23c78",
-              "url": "https://ll.thespacedevs.com/2.3.0/launches/d51da9b0-7251-4345-9708-934ba4c23c78/",
+              "url": "https://ll.thespacedevs.com/2.3.0/launches/d51da9b0-7251-4345-9708-934ba4c23c78/?format=json",
               "name": "Falcon 9 Block 5 | Starlink Group 6-63"
             }
           }
@@ -762516,7 +762516,7 @@
           {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -762693,13 +762693,13 @@
       },
       "pad": {
         "id": 80,
-        "url": "https://ll.thespacedevs.com/2.3.0/pads/80/",
+        "url": "https://ll.thespacedevs.com/2.3.0/pads/80/?format=json",
         "active": true,
         "agencies": [
           {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -762807,7 +762807,7 @@
         "location": {
           "response_mode": "normal",
           "id": 12,
-          "url": "https://ll.thespacedevs.com/2.3.0/locations/12/",
+          "url": "https://ll.thespacedevs.com/2.3.0/locations/12/?format=json",
           "name": "Cape Canaveral SFS, FL, USA",
           "celestial_body": {
             "response_mode": "normal",
@@ -762884,7 +762884,7 @@
         {
           "response_mode": "normal",
           "id": 25,
-          "url": "https://ll.thespacedevs.com/2.3.0/programs/25/",
+          "url": "https://ll.thespacedevs.com/2.3.0/programs/25/?format=json",
           "name": "Starlink",
           "image": {
             "id": 1890,
@@ -762908,7 +762908,7 @@
             {
               "response_mode": "list",
               "id": 121,
-              "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+              "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
               "name": "SpaceX",
               "abbrev": "SpX",
               "type": {
@@ -762928,7 +762928,7 @@
               "agency": {
                 "response_mode": "list",
                 "id": 121,
-                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+                "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
                 "name": "SpaceX",
                 "abbrev": "SpX",
                 "type": {
@@ -763470,7 +763470,7 @@
           "agency": {
             "response_mode": "list",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -1292021,9 +1292021,9 @@
           "priority": 0,
           "source": null,
           "title": "",
-          "description": "SpaceX designs, manufactures and launches advanced rockets and spacecraft. The company was founded in 2002 to revolutionize space technology, with the ultimate goal of enabling people to live on other planets.",
+          "description": "",
           "feature_image": null,
-          "url": "https://www.spacex.com/launches/starlink-mission-03-18-2020/",
+          "url": "http://www.spacex.com/sites/spacex/files/sixth_starlink_mission_overview.pdf",
           "type": null,
           "language": null
         },
@@ -1292031,9 +1292031,9 @@
           "priority": 0,
           "source": null,
           "title": "",
-          "description": "",
+          "description": "SpaceX designs, manufactures and launches advanced rockets and spacecraft. The company was founded in 2002 to revolutionize space technology, with the ultimate goal of enabling people to live on other planets.",
           "feature_image": null,
-          "url": "http://www.spacex.com/sites/spacex/files/sixth_starlink_mission_overview.pdf",
+          "url": "https://www.spacex.com/launches/starlink-mission-03-18-2020/",
           "type": null,
           "language": null
         }
@@ -1300769,27 +1300769,6 @@
         {
           "priority": 0,
           "source": "youtube.com",
-          "publisher": "SpaceX",
-          "title": "Starlink Mission",
-          "description": "SpaceX is targeting Monday, January 6 at 9:19 p.m. EST, or 2:19 UTC on January 7, for its third launch of Starlink satellites from Space Launch Complex 40 (SLC-40) at Cape Canaveral Air Force Station,...",
-          "feature_image": "https://i.ytimg.com/vi/HwyXo6T7jC4/maxresdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=HwyXo6T7jC4",
-          "type": {
-            "id": 1,
-            "name": "Official Webcast"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          },
-          "start_time": "2020-01-07T02:01:06Z",
-          "end_time": "2020-01-07T03:22:04Z",
-          "live": false
-        },
-        {
-          "priority": 0,
-          "source": "youtube.com",
           "publisher": "Space Launch Now",
           "title": "Watch the first SpaceX launch of 2020! - Falcon 9 Block 5 | Starlink 2",
           "description": "SpaceX launches a batch of 60 satellites for Starlink mega-constellation - SpaceX's project for space-based Internet communication system.\n\nLIKE and SUBSCRIBE if you enjoyed this video!\n\nLaunch Detail...",
@@ -1300806,6 +1300785,27 @@
           },
           "start_time": "2020-01-07T13:31:40Z",
           "end_time": "2020-01-07T13:36:18Z",
+          "live": false
+        },
+        {
+          "priority": 0,
+          "source": "youtube.com",
+          "publisher": "SpaceX",
+          "title": "Starlink Mission",
+          "description": "SpaceX is targeting Monday, January 6 at 9:19 p.m. EST, or 2:19 UTC on January 7, for its third launch of Starlink satellites from Space Launch Complex 40 (SLC-40) at Cape Canaveral Air Force Station,...",
+          "feature_image": "https://i.ytimg.com/vi/HwyXo6T7jC4/maxresdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=HwyXo6T7jC4",
+          "type": {
+            "id": 1,
+            "name": "Official Webcast"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          },
+          "start_time": "2020-01-07T02:01:06Z",
+          "end_time": "2020-01-07T03:22:04Z",
           "live": false
         }
       ],
@@ -1314470,27 +1314470,6 @@
         {
           "priority": 0,
           "source": "youtube.com",
-          "publisher": "SpaceX",
-          "title": "RADARSAT Constellation Mission",
-          "description": "SpaceX is targeting Wednesday, June 12 for launch of RADARSAT Constellation Mission from Space Launch Complex 4E (SLC-4E) at Vandenberg Air Force Base in California. The primary launch window opens at...",
-          "feature_image": "https://i.ytimg.com/vi/8A2nJd9Urk8/maxresdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=8A2nJd9Urk8",
-          "type": {
-            "id": 1,
-            "name": "Official Webcast"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          },
-          "start_time": "2019-06-12T13:57:36Z",
-          "end_time": "2019-06-12T15:21:07Z",
-          "live": false
-        },
-        {
-          "priority": 0,
-          "source": "youtube.com",
           "publisher": "Space Launch Now",
           "title": "Watch SpaceX launch RADARSAT on a Falcon 9!",
           "description": "LIKE and SUBSCRIBE if you enjoyed this video!\n\nThe Radarsat Constellation Mission is a follow-on project to RADARSAT-2 currently developed by MDA. The constellation will consist of a fleet of three sp...",
@@ -1314507,6 +1314486,27 @@
           },
           "start_time": "2019-06-13T05:22:07Z",
           "end_time": "2019-06-13T05:26:52Z",
+          "live": false
+        },
+        {
+          "priority": 0,
+          "source": "youtube.com",
+          "publisher": "SpaceX",
+          "title": "RADARSAT Constellation Mission",
+          "description": "SpaceX is targeting Wednesday, June 12 for launch of RADARSAT Constellation Mission from Space Launch Complex 4E (SLC-4E) at Vandenberg Air Force Base in California. The primary launch window opens at...",
+          "feature_image": "https://i.ytimg.com/vi/8A2nJd9Urk8/maxresdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=8A2nJd9Urk8",
+          "type": {
+            "id": 1,
+            "name": "Official Webcast"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          },
+          "start_time": "2019-06-12T13:57:36Z",
+          "end_time": "2019-06-12T15:21:07Z",
           "live": false
         }
       ],
@@ -1318032,27 +1318032,6 @@
         {
           "priority": 0,
           "source": "youtube.com",
-          "publisher": "SpaceX",
-          "title": "CRS-17 Mission",
-          "description": "SpaceX is targeting Saturday, May 4 for an instantaneous launch of its seventeenth Commercial Resupply Services mission (CRS-17) at 2:48 a.m. EDT, or 6:48 UTC, from Space Launch Complex 40 (SLC-40) at...",
-          "feature_image": "https://i.ytimg.com/vi/AQFhX5TvP0M/maxresdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=AQFhX5TvP0M",
-          "type": {
-            "id": 1,
-            "name": "Official Webcast"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          },
-          "start_time": "2019-05-04T06:29:06Z",
-          "end_time": "2019-05-04T07:04:09Z",
-          "live": false
-        },
-        {
-          "priority": 0,
-          "source": "youtube.com",
           "publisher": "Space Launch Now",
           "title": "Falcon 9 | CRS 17 - Launch Recap",
           "description": "LIKE and SUBSCRIBE if you enjoyed this video!\n\nSpaceX launched the Dragon spacecraft on their 15th operational cargo delivery mission to the International Space Station. The flight is being conducted ...",
@@ -1318069,6 +1318048,27 @@
           },
           "start_time": "2019-05-08T17:00:05Z",
           "end_time": "2019-05-08T17:03:05Z",
+          "live": false
+        },
+        {
+          "priority": 0,
+          "source": "youtube.com",
+          "publisher": "SpaceX",
+          "title": "CRS-17 Mission",
+          "description": "SpaceX is targeting Saturday, May 4 for an instantaneous launch of its seventeenth Commercial Resupply Services mission (CRS-17) at 2:48 a.m. EDT, or 6:48 UTC, from Space Launch Complex 40 (SLC-40) at...",
+          "feature_image": "https://i.ytimg.com/vi/AQFhX5TvP0M/maxresdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=AQFhX5TvP0M",
+          "type": {
+            "id": 1,
+            "name": "Official Webcast"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          },
+          "start_time": "2019-05-04T06:29:06Z",
+          "end_time": "2019-05-04T07:04:09Z",
           "live": false
         }
       ],
@@ -1340579,16 +1340579,6 @@
         {
           "priority": 0,
           "source": null,
-          "title": "",
-          "description": "",
-          "feature_image": null,
-          "url": "http://www.spacex.com/sites/spacex/files/ses-12missionpress_kit_6.2.18.pdf",
-          "type": null,
-          "language": null
-        },
-        {
-          "priority": 0,
-          "source": null,
           "title": "r/spacex - r/SpaceX CRS-15 Media Thread [Videos, Images, GIFs, Articles go here!]",
           "description": "r/spacex: Welcome to r/SpaceX, the premier SpaceX discussion community and the largest fan-run board on the American aerospace company SpaceX. This …",
           "feature_image": null,
@@ -1340615,30 +1340605,19 @@
           "url": "https://www.nasa.gov/press-release/spacex-crs-15-briefings-and-events",
           "type": null,
           "language": null
+        },
+        {
+          "priority": 0,
+          "source": null,
+          "title": "",
+          "description": "",
+          "feature_image": null,
+          "url": "http://www.spacex.com/sites/spacex/files/ses-12missionpress_kit_6.2.18.pdf",
+          "type": null,
+          "language": null
         }
       ],
       "vid_urls": [
-        {
-          "priority": 0,
-          "source": "youtube.com",
-          "publisher": "SpaceX",
-          "title": "CRS-15 Mission",
-          "description": "SpaceX is targeting Friday, June 29 for an instantaneous launch of its fifteenth Commercial Resupply Services mission (CRS-15) at 5:42 a.m. EDT, or 9:42 UTC, from Space Launch Complex 40 (SLC-40) at C...",
-          "feature_image": "https://i.ytimg.com/vi/ycMagB1s8XM/maxresdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=ycMagB1s8XM",
-          "type": {
-            "id": 1,
-            "name": "Official Webcast"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          },
-          "start_time": "2018-06-29T09:17:52Z",
-          "end_time": "2018-06-29T09:59:27Z",
-          "live": false
-        },
         {
           "priority": 0,
           "source": "youtube.com",
@@ -1340658,6 +1340637,27 @@
           },
           "start_time": "2018-06-29T10:18:48Z",
           "end_time": "2018-06-29T10:22:08Z",
+          "live": false
+        },
+        {
+          "priority": 0,
+          "source": "youtube.com",
+          "publisher": "SpaceX",
+          "title": "CRS-15 Mission",
+          "description": "SpaceX is targeting Friday, June 29 for an instantaneous launch of its fifteenth Commercial Resupply Services mission (CRS-15) at 5:42 a.m. EDT, or 9:42 UTC, from Space Launch Complex 40 (SLC-40) at C...",
+          "feature_image": "https://i.ytimg.com/vi/ycMagB1s8XM/maxresdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=ycMagB1s8XM",
+          "type": {
+            "id": 1,
+            "name": "Official Webcast"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          },
+          "start_time": "2018-06-29T09:17:52Z",
+          "end_time": "2018-06-29T09:59:27Z",
           "live": false
         }
       ],
@@ -1354143,27 +1354143,6 @@
           "priority": 0,
           "source": "youtube.com",
           "publisher": "SpaceX",
-          "title": "Falcon Heavy Test Flight",
-          "description": "Following its first test launch, Falcon Heavy is now the most powerful operational rocket in the world by a factor of two. With the ability to lift into orbit nearly 64 metric tons (141,000 lb)---a ma...",
-          "feature_image": "https://i.ytimg.com/vi/wbSwFU6tY1c/maxresdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=wbSwFU6tY1c",
-          "type": {
-            "id": 1,
-            "name": "Official Webcast"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          },
-          "start_time": "2018-02-06T20:15:11Z",
-          "end_time": "2018-02-06T20:58:16Z",
-          "live": false
-        },
-        {
-          "priority": 0,
-          "source": "youtube.com",
-          "publisher": "SpaceX",
           "title": "Live Views of Starman",
           "description": "",
           "feature_image": "https://i.ytimg.com/vi/aBr2kKAHN6M/maxresdefault.jpg",
@@ -1354179,6 +1354158,27 @@
           },
           "start_time": "2018-02-06T21:40:15Z",
           "end_time": "2018-02-07T02:19:54Z",
+          "live": false
+        },
+        {
+          "priority": 0,
+          "source": "youtube.com",
+          "publisher": "SpaceX",
+          "title": "Falcon Heavy Test Flight",
+          "description": "Following its first test launch, Falcon Heavy is now the most powerful operational rocket in the world by a factor of two. With the ability to lift into orbit nearly 64 metric tons (141,000 lb)---a ma...",
+          "feature_image": "https://i.ytimg.com/vi/wbSwFU6tY1c/maxresdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=wbSwFU6tY1c",
+          "type": {
+            "id": 1,
+            "name": "Official Webcast"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          },
+          "start_time": "2018-02-06T20:15:11Z",
+          "end_time": "2018-02-06T20:58:16Z",
           "live": false
         }
       ],
@@ -1433626,7 +1433626,7 @@
     },
     {
       "id": "9a50023f-07fe-45ac-9ac6-7fb6b5ea970d",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9a50023f-07fe-45ac-9ac6-7fb6b5ea970d/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9a50023f-07fe-45ac-9ac6-7fb6b5ea970d/",
       "name": "Falcon 1 | DemoSat",
       "response_mode": "detailed",
       "slug": "falcon-1-demosat",
@@ -1433665,7 +1433665,7 @@
       "launch_service_provider": {
         "response_mode": "normal",
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
+        "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
         "name": "SpaceX",
         "abbrev": "SpX",
         "type": {
@@ -1433841,7 +1433841,7 @@
         "configuration": {
           "response_mode": "detailed",
           "id": 133,
-          "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/133/?format=api",
+          "url": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/133/",
           "name": "Falcon 1",
           "families": [
             {
@@ -1433852,7 +1433852,7 @@
                 {
                   "response_mode": "normal",
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
+                  "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
                   "name": "SpaceX",
                   "abbrev": "SpX",
                   "type": {
@@ -1434046,7 +1434046,7 @@
           "manufacturer": {
             "response_mode": "normal",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {
@@ -1434271,7 +1434271,7 @@
             "launcher": {
               "response_mode": "normal",
               "id": 4,
-              "url": "https://ll.thespacedevs.com/2.3.0/launchers/4/?format=api",
+              "url": "https://ll.thespacedevs.com/2.3.0/launchers/4/",
               "flight_proven": true,
               "serial_number": "F1 B0002",
               "is_placeholder": false,
@@ -1434306,7 +1434306,7 @@
             "turn_around_time": null,
             "landing": {
               "id": 1191,
-              "url": "https://ll.thespacedevs.com/2.3.0/landings/1191/?format=api",
+              "url": "https://ll.thespacedevs.com/2.3.0/landings/1191/",
               "attempt": true,
               "success": false,
               "description": "Booster did not survive reentry.",
@@ -1434405,7 +1434405,7 @@
       },
       "pad": {
         "id": 107,
-        "url": "https://ll.thespacedevs.com/2.3.0/pads/107/?format=api",
+        "url": "https://ll.thespacedevs.com/2.3.0/pads/107/",
         "active": true,
         "agencies": [],
         "name": "Omelek Island",
@@ -1434431,7 +1434431,7 @@
         "location": {
           "response_mode": "normal",
           "id": 142,
-          "url": "https://ll.thespacedevs.com/2.3.0/locations/142/?format=api",
+          "url": "https://ll.thespacedevs.com/2.3.0/locations/142/",
           "name": "Ronald Reagan Ballistic Missile Defense Test Site, Kwajalein Atoll, Marshall Islands",
           "celestial_body": {
             "response_mode": "normal",
@@ -1434561,7 +1434561,7 @@
           "agency": {
             "response_mode": "list",
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=api",
+            "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
             "name": "SpaceX",
             "abbrev": "SpX",
             "type": {

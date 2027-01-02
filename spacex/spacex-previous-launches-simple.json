@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:26:20.460Z",
+  "updated_at": "2027-01-02T07:27:54.419Z",
   "count": 760,
   "launches": [
     {
@@ -36824,7 +36824,7 @@
     },
     {
       "id": "525ed290-dd97-4187-9118-d71f0b8285be",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/525ed290-dd97-4187-9118-d71f0b8285be/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/525ed290-dd97-4187-9118-d71f0b8285be/?format=api",
       "name": "Falcon 9 Block 5 | OneWeb 20",
       "slug": "falcon-9-block-5-oneweb-20",
       "launch_pad": {
@@ -40005,7 +40005,7 @@
     },
     {
       "id": "a059955d-baf8-436d-9a2f-e4746be5a636",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a059955d-baf8-436d-9a2f-e4746be5a636/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a059955d-baf8-436d-9a2f-e4746be5a636/?format=json",
       "name": "Falcon 9 Block 5 | Starlink Group 10-4",
       "slug": "falcon-9-block-5-starlink-group-10-4",
       "launch_pad": {
@@ -81611,7 +81611,7 @@
     },
     {
       "id": "9a50023f-07fe-45ac-9ac6-7fb6b5ea970d",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9a50023f-07fe-45ac-9ac6-7fb6b5ea970d/?format=api",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9a50023f-07fe-45ac-9ac6-7fb6b5ea970d/",
       "name": "Falcon 1 | DemoSat",
       "slug": "falcon-1-demosat",
       "launch_pad": {
